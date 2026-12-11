@@ -44,6 +44,141 @@ export interface UIStrings {
     bulletPackaging: string;
     bulletExport: string;
   };
+  flagship: {
+    badge: string;
+    body: string;
+    becomeDistributor: string;
+    viewRange: string;
+    badges: string[];
+  };
+  exportHome: { eyebrow: string; title: string; description: string };
+  industriesHome: { eyebrow: string; title: string };
+  whyUs: { eyebrow: string; title: string };
+  quoteCta: { title: string; body: string; requestWholesale: string; exportCapabilities: string };
+  footer: {
+    exportWelcome: string;
+    company: string;
+    products: string;
+    exportMarkets: string;
+    rights: string;
+  };
+  about: {
+    heroEyebrow: string;
+    heroTitle: string;
+    heroSubtitle: string;
+    focusEyebrow: string;
+    focusTitle: string;
+    focusP1: string;
+    focusP2: string;
+    partnerCta: string;
+    whyEyebrow: string;
+    whyTitle: string;
+  };
+  contact: {
+    heroEyebrow: string;
+    heroTitle: string;
+    heroSubtitle: string;
+    legalName: string;
+    email: string;
+    whatsapp: string;
+    exportInquiries: string;
+    exportInquiriesValue: string;
+    responseTime: string;
+    responseTimeValue: string;
+    helpText: string;
+  };
+  exportPage: {
+    heroEyebrow: string;
+    heroTitle: string;
+    heroSubtitle: string;
+    requestOffer: string;
+    capEyebrow: string;
+    capTitle: string;
+    packagingEyebrow: string;
+    packagingTitle: string;
+    marketsEyebrow: string;
+    marketsTitle: string;
+  };
+  productDetails: {
+    productDescription: string;
+    applicationAreas: string;
+    productStandards: string;
+    productNotFound: string;
+    downloadCatalog: string;
+    viewTds: string;
+  };
+  industriesPage: {
+    heroEyebrow: string;
+    heroTitle: string;
+    heroSubtitle: string;
+    discussCta: string;
+  };
+  form: {
+    name: string;
+    company: string;
+    country: string;
+    email: string;
+    phone: string;
+    productInterest: string;
+    selectCategory: string;
+    packagingPref: string;
+    selectPackaging: string;
+    quantity: string;
+    quantityPlaceholder: string;
+    message: string;
+    messagePlaceholder: string;
+    submit: string;
+    submitting: string;
+    toastTitle: string;
+    toastBody: string;
+    errorTitle: string;
+    errorBody: string;
+    networkError: string;
+  };
+  notFound: { title: string; body: string; goHome: string };
+  errorPage: { title: string; body: string; tryAgain: string; goHome: string };
+  common: {
+    backToHome: string;
+    backToBrands: string;
+    backToProducts: string;
+    catalogs: string;
+    catalog: string;
+    viewProducts: string;
+  };
+  imgAlt: {
+    heroProducts: string;
+    flagshipFamily: string;
+    yokohamaFactory: string;
+    exportWarehouse: string;
+    productDisplay: string;
+  };
+  blogPage: {
+    heroTitle: string;
+    heroSubtitle: string;
+    generalInfo: string;
+    faq: string;
+    backToBlog: string;
+    readMore: string;
+    ctaTitle: string;
+    ctaBody: string;
+  };
+}
+
+const en: UIStrings = {
+  nav: {
+    products: "Oil Products",
+    catalogs: "Catalogues",
+    industries: "Industries",
+    export: "Export",
+    about: "About",
+    contact: "Contact",
+    blog: "Blog",
+    brandBadge: "Brand",
+    requestQuote: "Request Quote",
+    tagline: "Lubricant Export",
+    toggleMenu: "Toggle menu",
+    whatsappLabel: "Contact us on WhatsApp",
+  },
   lang: {
     switchToEn: "English",
     switchToTr: "Türkçe",
@@ -64,6 +199,19 @@ export interface UIStrings {
     bulletBulk: "Bulk & container supply",
     bulletPackaging: "Flexible packaging",
     bulletExport: "Export ready",
+  },
+  flagship: {
+    badge: "Distributed Brand",
+    body: "MODEL GRUP supports international buyers with flexible lubricant supply and export services.",
+    becomeDistributor: "Become a Distributor",
+    viewRange: "View Range",
+    badges: [
+      "Authorized Motor Oil Distributor",
+      "Wide Product Range",
+      "Export Ready",
+      "Technical Support",
+      "Long-Term Supply",
+    ],
   },
   exportHome: {
     eyebrow: "Export & Wholesale",
@@ -193,6 +341,7 @@ export interface UIStrings {
   imgAlt: {
     heroProducts: "motor oils displayed in a warm cream industrial showroom",
     flagshipFamily: "flagship lubricant product family display",
+    yokohamaFactory: "Motor Oil production facility",
     exportWarehouse: "International lubricant export warehouse with oil drums",
     productDisplay: "lubricant product display",
   },
@@ -246,6 +395,19 @@ const tr: UIStrings = {
     bulletPackaging: "Esnek ambalaj",
     bulletExport: "İhracata hazır",
   },
+  flagship: {
+    badge: "Distribütör Markamız",
+    body: "MODEL GRUP, Orta Doğu ve Avrupa için motor yağlarının yetkili distribütörüdür. Motor yağı portföyü; binek araçlardan ağır hizmete, endüstriyel uygulamalardan denizcilik ve tarıma kadar birçok ihtiyaca cevap verir.",
+    becomeDistributor: "Distribütörlük İçin İletişime Geçin",
+    viewRange: "Serisini Görün",
+    badges: [
+      "Yetkili Motor Yağı Distribütörü",
+      "Geniş Ürün Yelpazesi",
+      "İhracata Hazır",
+      "Teknik Destek",
+      "Uzun Vadeli Tedarik",
+    ],
+  },
   exportHome: {
     eyebrow: "İhracat ve Toptan",
     title: "Distribütörler, Toptancılar ve Uluslararası Alıcılar için",
@@ -277,11 +439,11 @@ const tr: UIStrings = {
     heroEyebrow: "MODEL GRUP Hakkında",
     heroTitle: "Uluslararası Yağ Tedariki",
     heroSubtitle:
-      "MODEL GRUP, Orta Doğu ve Avrupa'daki distribütörlere ve uluslararası alıcılara yağ tedarik eder.",
+      "MODEL GRUP, distribütörlere, toptancılara ve uluslararası alıcılara yağ tedarik eder.",
     focusEyebrow: "Odağımız",
     focusTitle: "Uluslararası Tedarik İçin Hazır",
     focusP1:
-      "motor yağlarının distribütörlüğünü yaparken uluslararası alıcıları konteyner siparişi, esnek tedarik ve ihracat dokümantasyonuyla destekliyoruz.",
+      "Uluslararası alıcılara konteyner siparişi, esnek tedarik ve ihracat dokümantasyonuyla destek oluyoruz.",
     focusP2:
       "Ekibimiz; ürün ve tedarik formatlarını her pazara uygun hale getirmek için distribütörler, toptancılar, filolar ve endüstriyel alıcılarla çalışır.",
     partnerCta: "MODEL GRUP ile İş Ortağı Olun",
@@ -375,6 +537,7 @@ const tr: UIStrings = {
   imgAlt: {
     heroProducts: "Sıcak krem tonlu endüstriyel bir alanda sergilenen motor yağları",
     flagshipFamily: "amiral ürün ailesi sergisi",
+    yokohamaFactory: "Motor Oil üretim tesisi",
     exportWarehouse: "Varillerle dolu uluslararası madeni yağ ihracat deposu",
     productDisplay: "madeni yağ ürün sergisi",
   },
@@ -428,6 +591,19 @@ const ru: UIStrings = {
     bulletPackaging: "Гибкая упаковка",
     bulletExport: "Готово к экспорту",
   },
+  flagship: {
+    badge: "Дистрибьюторский бренд",
+    body: "MODEL GRUP — официальный дистрибьютор моторных масел на Ближнем Востоке и в Европе. Ассортимент моторных масел охватывает легковые автомобили, тяжелый транспорт, промышленность, судоходство и сельское хозяйство.",
+    becomeDistributor: "Стать дистрибьютором",
+    viewRange: "Посмотреть линейку ",
+    badges: [
+      "Официальный дистрибьютор моторных масел",
+      "Широкий ассортимент",
+      "Готово к экспорту",
+      "Техническая поддержка",
+      "Долгосрочные поставки",
+    ],
+  },
   exportHome: {
     eyebrow: "Экспорт и опт",
     title: "Создано для дистрибьюторов, оптовиков и международных покупателей",
@@ -463,7 +639,7 @@ const ru: UIStrings = {
     focusEyebrow: "Наш фокус",
     focusTitle: "Создано для международных поставок",
     focusP1:
-      "Мы дистрибутируем моторные масла и поддерживаем международных покупателей контейнерными заказами, гибкими поставками и экспортной документацией.",
+      "Мы поддерживаем международных покупателей контейнерными заказами, гибкими поставками и экспортной документацией.",
     focusP2: "Наша команда помогает подобрать продукцию и формат поставки для каждого рынка.",
     partnerCta: "Стать партнёром MODEL GRUP",
     whyEyebrow: "Почему MODEL GRUP",
@@ -558,6 +734,7 @@ const ru: UIStrings = {
   imgAlt: {
     heroProducts: "Моторные масла в промышленном шоуруме тёплого кремового оттенка",
     flagshipFamily: "Витрина флагманского семейства смазочных материалов ",
+    yokohamaFactory: "Производственное предприятие Motor Oil",
     exportWarehouse: "Международный склад экспорта смазочных материалов с бочками масла",
     productDisplay: "Витрина смазочных материалов ",
   },
@@ -611,6 +788,19 @@ const fa: UIStrings = {
     bulletPackaging: "بسته‌بندی انعطاف‌پذیر",
     bulletExport: "آماده صادرات",
   },
+  flagship: {
+    badge: "برند تحت توزیع",
+    body: "MODEL GRUP توزیع‌کننده رسمی روغن موتورهای در خاورمیانه و اروپا است. سبد روغن موتور آن کاربردهای خودروهای سواری، حمل‌ونقل سنگین، صنعت، دریانوردی و کشاورزی را پوشش می‌دهد.",
+    becomeDistributor: "درخواست نمایندگی",
+    viewRange: "مشاهده محصولات ",
+    badges: [
+      "توزیع‌کننده رسمی روغن موتور",
+      "سبد گسترده محصولات",
+      "آماده صادرات",
+      "پشتیبانی فنی",
+      "تأمین بلندمدت",
+    ],
+  },
   exportHome: {
     eyebrow: "صادرات و عمده‌فروشی",
     title: "طراحی‌شده برای توزیع‌کنندگان، عمده‌فروشان و خریداران بین‌المللی",
@@ -644,8 +834,7 @@ const fa: UIStrings = {
     heroSubtitle: "MODEL GRUP روانکارها را برای توزیع‌کنندگان، عمده‌فروشان و خریداران بین‌المللی تأمین می‌کند.",
     focusEyebrow: "تمرکز ما",
     focusTitle: "آماده برای تأمین بین‌المللی",
-    focusP1:
-      "ما روغن موتورهای را توزیع می‌کنیم و با سفارش کانتینری، تأمین انعطاف‌پذیر و اسناد صادراتی از خریداران بین‌المللی پشتیبانی می‌کنیم.",
+    focusP1: "با سفارش کانتینری، تأمین انعطاف‌پذیر و اسناد صادراتی از خریداران بین‌المللی پشتیبانی می‌کنیم.",
     focusP2: "تیم ما برای انتخاب محصول و روش تأمین مناسب هر بازار با شرکای تجاری همکاری می‌کند.",
     partnerCta: "همکاری با MODEL GRUP",
     whyEyebrow: "چرا MODEL GRUP",
@@ -738,6 +927,7 @@ const fa: UIStrings = {
   imgAlt: {
     heroProducts: "روغن‌های موتور در یک نمایشگاه صنعتی با رنگ کرم گرم",
     flagshipFamily: "نمایش خانواده محصولات پرچم‌دار روان‌کننده ",
+    yokohamaFactory: "تأسیسات تولیدی روغن موتور ",
     exportWarehouse: "انبار بین‌المللی صادرات روان‌کننده با بشکه‌های روغن",
     productDisplay: "نمایش محصول روان‌کننده ",
   },
@@ -790,6 +980,19 @@ const ar: UIStrings = {
     bulletPackaging: "تغليف مرن",
     bulletExport: "جاهز للتصدير",
   },
+  flagship: {
+    badge: "علامتنا الموزعة",
+    body: "MODEL GRUP هي الموزع المعتمد لزيوت محركات في الشرق الأوسط وأوروبا. تغطي مجموعة زيوت المحركات سيارات الركاب والنقل الثقيل والصناعة والعمليات البحرية والزراعة.",
+    becomeDistributor: "كن موزعاً",
+    viewRange: "شاهد مجموعة ",
+    badges: [
+      "الموزع المعتمد لزيوت المحركات",
+      "مجموعة واسعة",
+      "جاهز للتصدير",
+      "دعم فني",
+      "توريد طويل الأمد",
+    ],
+  },
   exportHome: {
     eyebrow: "التصدير والجملة",
     title: "مصمم للموزعين وتجار الجملة والمشترين الدوليين",
@@ -824,7 +1027,7 @@ const ar: UIStrings = {
     focusEyebrow: "تركيزنا",
     focusTitle: "جاهزون للتوريد الدولي",
     focusP1:
-      "نوزع زيوت محركات وندعم المشترين الدوليين بطلبات الحاويات والتوريد المرن ووثائق التصدير.",
+      "ندعم المشترين الدوليين بطلبات الحاويات والتوريد المرن ووثائق التصدير.",
     focusP2: "يعمل فريقنا مع الشركاء لاختيار المنتجات وصيغ التوريد الملائمة لكل سوق.",
     partnerCta: "كن شريكاً لـ MODEL GRUP",
     whyEyebrow: "لماذا MODEL GRUP",
@@ -916,6 +1119,7 @@ const ar: UIStrings = {
   imgAlt: {
     heroProducts: "زيوت محركات معروضة في صالة صناعية بدرجات كريمية دافئة",
     flagshipFamily: "عرض عائلة منتجات الرائدة لمواد التشحيم",
+    yokohamaFactory: "منشأة إنتاج زيوت محركات ",
     exportWarehouse: "مستودع دولي لتصدير مواد التشحيم مع براميل الزيت",
     productDisplay: "عرض منتج مواد التشحيم ",
   },
@@ -968,6 +1172,19 @@ const de: UIStrings = {
     bulletPackaging: "Flexible Verpackung",
     bulletExport: "Exportbereit",
   },
+  flagship: {
+    badge: "Vertriebene Marke",
+    body: "MODEL GRUP ist autorisierter Distributor für Motoröle im Nahen Osten und in Europa. Das Motorölportfolio bedient Pkw, Schwertransport, Industrie, Schifffahrt und Landwirtschaft.",
+    becomeDistributor: "Distributor werden",
+    viewRange: "Sortiment ansehen",
+    badges: [
+      "Autorisierter Motoröl-Distributor",
+      "Breites Sortiment",
+      "Exportbereit",
+      "Technischer Support",
+      "Langfristige Versorgung",
+    ],
+  },
   exportHome: {
     eyebrow: "Export & Großhandel",
     title: "Entwickelt für Distributoren, Großhändler und internationale Käufer",
@@ -1003,7 +1220,7 @@ const de: UIStrings = {
     focusEyebrow: "Unser Fokus",
     focusTitle: "Für internationale Versorgung ausgelegt",
     focusP1:
-      "Wir vertreiben Motoröle und unterstützen internationale Käufer mit Containerbestellungen, flexibler Versorgung und Exportdokumentation.",
+      "Wir unterstützen internationale Käufer mit Containerbestellungen, flexibler Versorgung und Exportdokumentation.",
     focusP2: "Unser Team stimmt Produkte und Lieferformate auf die Anforderungen jedes Marktes ab.",
     partnerCta: "Partner von MODEL GRUP werden",
     whyEyebrow: "Warum MODEL GRUP",
@@ -1098,6 +1315,7 @@ const de: UIStrings = {
   imgAlt: {
     heroProducts: "Motoröle in einem warmen cremefarbenen Industrie-Showroom",
     flagshipFamily: "Präsentation der Flaggschiff-Schmierstoff-Produktfamilie",
+    yokohamaFactory: "Produktionsanlage von Motor Oil",
     exportWarehouse: "Internationales Schmierstoff-Exportlager mit Ölfässern",
     productDisplay: "Schmierstoff-Produktpräsentation",
   },
@@ -1151,6 +1369,19 @@ const fr: UIStrings = {
     bulletPackaging: "Emballage flexible",
     bulletExport: "Prêt à l'export",
   },
+  flagship: {
+    badge: "Marque distribuée",
+    body: "MODEL GRUP est le distributeur agréé des huiles moteur au Moyen-Orient et en Europe. La gamme d'huiles moteur couvre les véhicules particuliers, le transport lourd, l'industrie, le maritime et l'agriculture.",
+    becomeDistributor: "Devenir distributeur",
+    viewRange: "Voir la gamme ",
+    badges: [
+      "Distributeur agréé d'huiles moteur",
+      "Large gamme",
+      "Prêt à l'export",
+      "Support technique",
+      "Approvisionnement durable",
+    ],
+  },
   exportHome: {
     eyebrow: "Export & Gros",
     title: "Conçu pour les distributeurs, grossistes et acheteurs internationaux",
@@ -1186,7 +1417,7 @@ const fr: UIStrings = {
     focusEyebrow: "Notre priorité",
     focusTitle: "Conçu pour l'approvisionnement international",
     focusP1:
-      "Nous distribuons les huiles moteur et accompagnons les acheteurs internationaux avec les commandes en conteneur, l'approvisionnement flexible et la documentation d'exportation.",
+      "Nous accompagnons les acheteurs internationaux avec les commandes en conteneur, l'approvisionnement flexible et la documentation d'exportation.",
     focusP2:
       "Notre équipe adapte les produits et formats d'approvisionnement aux besoins de chaque marché.",
     partnerCta: "Devenir partenaire de MODEL GRUP",
@@ -1283,6 +1514,7 @@ const fr: UIStrings = {
     heroProducts:
       "Huiles moteur présentées dans un showroom industriel aux tons crème chauds",
     flagshipFamily: "Présentation de la gamme phare de lubrifiants ",
+    yokohamaFactory: "Site de production des huiles moteur ",
     exportWarehouse: "Entrepôt international d'exportation de lubrifiants avec fûts d'huile",
     productDisplay: "Présentation de produits lubrifiants ",
   },
@@ -1308,6 +1540,7 @@ export type PageKey =
   | "contact"
   | "export"
   | "industries"
+  | "yokohama"
   | "catalogs"
   | "blog";
 
@@ -1330,7 +1563,7 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
     ),
     about: pageMeta(
       "About MODEL GRUP",
-      "International lubricant supply for distributors, wholesalers and buyers.",
+      "Authorized distributor of motor oils for the Middle East and Europe.",
     ),
     contact: pageMeta(
       "Request a Quote | MODEL GRUP",
@@ -1344,9 +1577,13 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
       "Industries | MODEL GRUP",
       "Lubricant solutions for automotive, industrial, fleet, agriculture and marine operations.",
     ),
+    yokohama: pageMeta(
+      "Motor Oil & Engine Lubricants | MODEL GRUP",
+      "Explore engine oils by SAE grade: passenger car, diesel and motorcycle motor oils. Contact MODEL GRUP for wholesale supply in Europe and the Middle East.",
+    ),
     catalogs: pageMeta(
       "Catalogues | MODEL GRUP",
-      "Contact MODEL GRUP for lubricant supply information.",
+      "Download the official motor oil and VOLT battery catalogues.",
     ),
     blog: pageMeta(
       "Blog | MODEL GRUP",
@@ -1360,7 +1597,7 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
     ),
     about: pageMeta(
       "MODEL GRUP Hakkında",
-      "Distribütörler, toptancılar ve uluslararası alıcılar için yağ tedariki.",
+      "Orta Doğu ve Avrupa için motor yağları yetkili distribütörü.",
     ),
     contact: pageMeta(
       "Teklif Al | MODEL GRUP",
@@ -1374,9 +1611,13 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
       "Sektörler | MODEL GRUP",
       "Otomotiv, endüstri, filo, tarım ve denizcilik için yağ çözümleri.",
     ),
+    yokohama: pageMeta(
+      "Motor Yağı | Yetkili Distribütör MODEL GRUP",
+      "binek araç, dizel ve motosiklet motor yağlarını viskoziteye göre inceleyin. MODEL GRUP'tan toptan yağ fiyatı, katalog ve ihracat teklifi alın.",
+    ),
     catalogs: pageMeta(
       "Katalogları | MODEL GRUP",
-      "Yağ tedariği hakkında bilgi için MODEL GRUP ile iletişime geçin.",
+      "Resmi motor yağı ve VOLT akü kataloglarını indirin.",
     ),
     blog: pageMeta(
       "Blog | MODEL GRUP",
@@ -1390,7 +1631,7 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
     ),
     about: pageMeta(
       "О MODEL GRUP",
-      "Поставки смазочных материалов для дистрибьюторов, оптовиков и международных покупателей.",
+      "Официальный дистрибьютор моторных масел на Ближнем Востоке и в Европе.",
     ),
     contact: pageMeta(
       "Запросить предложение | MODEL GRUP",
@@ -1404,9 +1645,13 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
       "Отрасли | MODEL GRUP",
       "Смазочные решения для транспорта, промышленности, сельского хозяйства и флота.",
     ),
+    yokohama: pageMeta(
+      "Моторные масла | Официальный дистрибьютор MODEL GRUP",
+      "Откройте моторные масла от MODEL GRUP для Ближнего Востока и Европы.",
+    ),
     catalogs: pageMeta(
       "Каталоги | MODEL GRUP",
-      "Свяжитесь с MODEL GRUP по вопросам поставок смазочных материалов.",
+      "Скачайте официальные каталоги моторных масел и аккумуляторов VOLT.",
     ),
     blog: pageMeta(
       "Блог | MODEL GRUP",
@@ -1420,7 +1665,7 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
     ),
     about: pageMeta(
       "درباره MODEL GRUP",
-      "تأمین روانکار برای توزیع‌کنندگان و خریداران بین‌المللی.",
+      "توزیع‌کننده رسمی روغن موتور در خاورمیانه و اروپا.",
     ),
     contact: pageMeta(
       "درخواست قیمت | MODEL GRUP",
@@ -1434,9 +1679,13 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
       "صنایع | MODEL GRUP",
       "راهکارهای روانکاری برای خودرو، صنعت، ناوگان، کشاورزی و دریانوردی.",
     ),
+    yokohama: pageMeta(
+      "روغن موتور | توزیع‌کننده رسمی MODEL GRUP",
+      "روغن موتورهای را با توزیع MODEL GRUP در خاورمیانه و اروپا مشاهده کنید.",
+    ),
     catalogs: pageMeta(
       "کاتالوگ‌های | MODEL GRUP",
-      "برای اطلاعات تأمین روانکار با MODEL GRUP تماس بگیرید.",
+      "کاتالوگ‌های رسمی روغن موتور و باتری VOLT را دانلود کنید.",
     ),
     blog: pageMeta("وبلاگ | MODEL GRUP", "راهنماهای فنی روانکار و منابع صنعتی MODEL GRUP."),
   },
@@ -1447,7 +1696,7 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
     ),
     about: pageMeta(
       "عن MODEL GRUP",
-      "توريد زيوت التشحيم للموزعين وتجار الجملة والمشترين الدوليين.",
+      "الموزع المعتمد لزيوت محركات في الشرق الأوسط وأوروبا.",
     ),
     contact: pageMeta(
       "طلب عرض سعر | MODEL GRUP",
@@ -1461,9 +1710,13 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
       "القطاعات | MODEL GRUP",
       "حلول زيوت للسيارات والصناعة والأساطيل والزراعة والبحرية.",
     ),
+    yokohama: pageMeta(
+      "زيوت محركات | الموزع المعتمد MODEL GRUP",
+      "استكشف زيوت محركات التي توزعها MODEL GRUP في الشرق الأوسط وأوروبا.",
+    ),
     catalogs: pageMeta(
       "كتالوجات | MODEL GRUP",
-      "تواصل مع MODEL GRUP للاستفسار عن توريد زيوت التشحيم.",
+      "حمّل الكتالوجات الرسمية لزيوت محركات وبطاريات VOLT.",
     ),
     blog: pageMeta("المدونة | MODEL GRUP", "أدلة فنية للزيوت وموارد صناعية من MODEL GRUP."),
   },
@@ -1474,7 +1727,7 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
     ),
     about: pageMeta(
       "Über MODEL GRUP",
-      "Schmierstoffversorgung für Distributoren, Großhändler und internationale Käufer.",
+      "Autorisierter Distributor für Motoröle im Nahen Osten und in Europa.",
     ),
     contact: pageMeta(
       "Angebot anfordern | MODEL GRUP",
@@ -1488,9 +1741,13 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
       "Branchen | MODEL GRUP",
       "Schmierstofflösungen für Automotive, Industrie, Flotten, Landwirtschaft und Marine.",
     ),
+    yokohama: pageMeta(
+      "Motoröle | Autorisierter Distributor MODEL GRUP",
+      "Entdecken Sie Motoröle von MODEL GRUP für den Nahen Osten und Europa.",
+    ),
     catalogs: pageMeta(
       "Kataloge | MODEL GRUP",
-      "Kontaktieren Sie MODEL GRUP für Informationen zur Schmierstoffversorgung.",
+      "Laden Sie die offiziellen Kataloge für Motoröle und VOLT Batterien herunter.",
     ),
     blog: pageMeta(
       "Blog | MODEL GRUP",
@@ -1504,7 +1761,7 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
     ),
     about: pageMeta(
       "À propos de MODEL GRUP",
-      "Approvisionnement en lubrifiants pour distributeurs, grossistes et acheteurs internationaux.",
+      "Distributeur agréé des huiles moteur au Moyen-Orient et en Europe.",
     ),
     contact: pageMeta(
       "Demander un devis | MODEL GRUP",
@@ -1518,9 +1775,13 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
       "Secteurs | MODEL GRUP",
       "Solutions lubrifiantes pour l'automobile, l'industrie, les flottes, l'agriculture et le maritime.",
     ),
+    yokohama: pageMeta(
+      "Huiles moteur | Distributeur agréé MODEL GRUP",
+      "Découvrez les huiles moteur distribuées par MODEL GRUP au Moyen-Orient et en Europe.",
+    ),
     catalogs: pageMeta(
       "Catalogues | MODEL GRUP",
-      "Contactez MODEL GRUP pour toute information sur l'approvisionnement en lubrifiants.",
+      "Téléchargez les catalogues officiels des huiles moteur et des batteries VOLT.",
     ),
     blog: pageMeta(
       "Blog | MODEL GRUP",
