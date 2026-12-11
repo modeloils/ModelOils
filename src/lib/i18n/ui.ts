@@ -40,146 +40,10 @@ export interface UIStrings {
     titleHighlight: string;
     subtitle: string;
     requestQuote: string;
-    exploreYokohama: string;
     bulletBulk: string;
     bulletPackaging: string;
     bulletExport: string;
   };
-  flagship: {
-    badge: string;
-    body: string;
-    becomeDistributor: string;
-    viewRange: string;
-    badges: string[];
-  };
-  exportHome: { eyebrow: string; title: string; description: string };
-  industriesHome: { eyebrow: string; title: string };
-  whyUs: { eyebrow: string; title: string };
-  quoteCta: { title: string; body: string; requestWholesale: string; exportCapabilities: string };
-  footer: {
-    exportWelcome: string;
-    company: string;
-    products: string;
-    exportMarkets: string;
-    rights: string;
-  };
-  about: {
-    heroEyebrow: string;
-    heroTitle: string;
-    heroSubtitle: string;
-    focusEyebrow: string;
-    focusTitle: string;
-    focusP1: string;
-    focusP2: string;
-    partnerCta: string;
-    whyEyebrow: string;
-    whyTitle: string;
-  };
-  contact: {
-    heroEyebrow: string;
-    heroTitle: string;
-    heroSubtitle: string;
-    legalName: string;
-    email: string;
-    whatsapp: string;
-    exportInquiries: string;
-    exportInquiriesValue: string;
-    responseTime: string;
-    responseTimeValue: string;
-    helpText: string;
-  };
-  exportPage: {
-    heroEyebrow: string;
-    heroTitle: string;
-    heroSubtitle: string;
-    requestOffer: string;
-    capEyebrow: string;
-    capTitle: string;
-    packagingEyebrow: string;
-    packagingTitle: string;
-    marketsEyebrow: string;
-    marketsTitle: string;
-  };
-  productDetails: {
-    productDescription: string;
-    applicationAreas: string;
-    productStandards: string;
-    productNotFound: string;
-    downloadCatalog: string;
-    viewTds: string;
-  };
-  industriesPage: {
-    heroEyebrow: string;
-    heroTitle: string;
-    heroSubtitle: string;
-    discussCta: string;
-  };
-  form: {
-    name: string;
-    company: string;
-    country: string;
-    email: string;
-    phone: string;
-    productInterest: string;
-    selectCategory: string;
-    packagingPref: string;
-    selectPackaging: string;
-    quantity: string;
-    quantityPlaceholder: string;
-    message: string;
-    messagePlaceholder: string;
-    submit: string;
-    submitting: string;
-    toastTitle: string;
-    toastBody: string;
-    errorTitle: string;
-    errorBody: string;
-    networkError: string;
-  };
-  notFound: { title: string; body: string; goHome: string };
-  errorPage: { title: string; body: string; tryAgain: string; goHome: string };
-  common: {
-    backToHome: string;
-    backToBrands: string;
-    backToProducts: string;
-    catalogs: string;
-    catalog: string;
-    viewProducts: string;
-  };
-  imgAlt: {
-    heroProducts: string;
-    flagshipFamily: string;
-    yokohamaFactory: string;
-    exportWarehouse: string;
-    productDisplay: string;
-  };
-  blogPage: {
-    heroTitle: string;
-    heroSubtitle: string;
-    generalInfo: string;
-    faq: string;
-    backToBlog: string;
-    readMore: string;
-    ctaTitle: string;
-    ctaBody: string;
-  };
-}
-
-const en: UIStrings = {
-  nav: {
-    products: "Oil Products",
-    catalogs: "Catalogues",
-    industries: "Industries",
-    export: "Export",
-    about: "About",
-    contact: "Contact",
-    blog: "Blog",
-    brandBadge: "Brand",
-    requestQuote: "Request Quote",
-    tagline: "Lubricant Export",
-    toggleMenu: "Toggle menu",
-    whatsappLabel: "Contact us on WhatsApp",
-  },
   lang: {
     switchToEn: "English",
     switchToTr: "Türkçe",
@@ -192,28 +56,14 @@ const en: UIStrings = {
   },
   hero: {
     badge: "International Lubricant Export",
-    titlePre: "YOKOHAMA Oil Solutions for",
+    titlePre: "Lubricant Supply for",
     titleHighlight: "Distributors & Wholesalers",
     subtitle:
-      "MODEL GRUP supplies YOKOHAMA motor oils and complementary automotive fluids for distributors, wholesalers, fleets and international buyers.",
+      "MODEL GRUP supplies motor oils and complementary automotive fluids for distributors, wholesalers, fleets and international buyers.",
     requestQuote: "Request a Quote",
-    exploreYokohama: "Explore YOKOHAMA Products",
     bulletBulk: "Bulk & container supply",
     bulletPackaging: "Flexible packaging",
     bulletExport: "Export ready",
-  },
-  flagship: {
-    badge: "Distributed Brand",
-    body: "MODEL GRUP is the authorized distributor of Yokohama motor oils for the Middle East and Europe. The motor oil portfolio supports passenger vehicles, heavy-duty transport, industry, marine operations and agriculture.",
-    becomeDistributor: "Become a Distributor",
-    viewRange: "View Yokohama Range",
-    badges: [
-      "Authorized Motor Oil Distributor",
-      "Wide Product Range",
-      "Export Ready",
-      "Technical Support",
-      "Long-Term Supply",
-    ],
   },
   exportHome: {
     eyebrow: "Export & Wholesale",
@@ -244,13 +94,13 @@ const en: UIStrings = {
   },
   about: {
     heroEyebrow: "About MODEL GRUP",
-    heroTitle: "Authorized Distributor of Yokohama Motor Oils",
+    heroTitle: "Global Lubricant Supply",
     heroSubtitle:
-      "MODEL GRUP is the authorized distributor of Yokohama motor oils for the Middle East and Europe.",
+      "MODEL GRUP supplies lubricants to distributors, wholesalers and international buyers.",
     focusEyebrow: "Our Focus",
     focusTitle: "Built for International Supply",
     focusP1:
-      "We distribute Yokohama motor oils while supporting international buyers with container ordering, flexible supply and export documentation.",
+      "We support international buyers with container ordering, flexible supply and export documentation.",
     focusP2:
       "Our team works with distributors, wholesalers, fleets and industrial buyers to match products and supply formats to each market.",
     partnerCta: "Partner With MODEL GRUP",
@@ -269,7 +119,7 @@ const en: UIStrings = {
     responseTime: "Response Time",
     responseTimeValue: "Typically within 1–2 business days",
     helpText:
-      "Whether you are a distributor, wholesaler, importer or fleet operator, share your requirements and our team will match the right Yokohama products and packaging for your market.",
+      "Whether you are a distributor, wholesaler, importer or fleet operator, share your requirements and our team will match the right products and packaging for your market.",
   },
   exportPage: {
     heroEyebrow: "Export & Wholesale",
@@ -341,11 +191,10 @@ const en: UIStrings = {
     viewProducts: "View products",
   },
   imgAlt: {
-    heroProducts: "YOKOHAMA motor oils displayed in a warm cream industrial showroom",
-    flagshipFamily: "Yokohama flagship lubricant product family display",
-    yokohamaFactory: "Yokohama Motor Oil production facility",
+    heroProducts: "motor oils displayed in a warm cream industrial showroom",
+    flagshipFamily: "flagship lubricant product family display",
     exportWarehouse: "International lubricant export warehouse with oil drums",
-    productDisplay: "Yokohama lubricant product display",
+    productDisplay: "lubricant product display",
   },
   blogPage: {
     heroTitle: "Technical Resources",
@@ -389,27 +238,13 @@ const tr: UIStrings = {
   hero: {
     badge: "Uluslararası Yağ İhracatı",
     titlePre: "Distribütörler ve Toptancılar için",
-    titleHighlight: "YOKOHAMA Yağ Çözümleri",
+    titleHighlight: "Yağ Çözümleri",
     subtitle:
-      "MODEL GRUP; distribütörler, toptancılar, filolar ve uluslararası alıcılar için YOKOHAMA motor yağları ve tamamlayıcı otomotiv sıvıları sunar.",
+      "MODEL GRUP; distribütörler, toptancılar, filolar ve uluslararası alıcılar için motor yağları ve tamamlayıcı otomotiv sıvıları sunar.",
     requestQuote: "Teklif Al",
-    exploreYokohama: "YOKOHAMA Ürünlerini Keşfedin",
     bulletBulk: "Dökme ve konteyner tedariği",
     bulletPackaging: "Esnek ambalaj",
     bulletExport: "İhracata hazır",
-  },
-  flagship: {
-    badge: "Distribütör Markamız",
-    body: "MODEL GRUP, Orta Doğu ve Avrupa için Yokohama motor yağlarının yetkili distribütörüdür. Motor yağı portföyü; binek araçlardan ağır hizmete, endüstriyel uygulamalardan denizcilik ve tarıma kadar birçok ihtiyaca cevap verir.",
-    becomeDistributor: "Distribütörlük İçin İletişime Geçin",
-    viewRange: "Yokohama Serisini Görün",
-    badges: [
-      "Yetkili Motor Yağı Distribütörü",
-      "Geniş Ürün Yelpazesi",
-      "İhracata Hazır",
-      "Teknik Destek",
-      "Uzun Vadeli Tedarik",
-    ],
   },
   exportHome: {
     eyebrow: "İhracat ve Toptan",
@@ -440,13 +275,13 @@ const tr: UIStrings = {
   },
   about: {
     heroEyebrow: "MODEL GRUP Hakkında",
-    heroTitle: "Yokohama Motor Yağları Yetkili Distribütörü",
+    heroTitle: "Uluslararası Yağ Tedariki",
     heroSubtitle:
-      "MODEL GRUP, Orta Doğu ve Avrupa için Yokohama motor yağlarının yetkili distribütörüdür.",
+      "MODEL GRUP, Orta Doğu ve Avrupa'daki distribütörlere ve uluslararası alıcılara yağ tedarik eder.",
     focusEyebrow: "Odağımız",
     focusTitle: "Uluslararası Tedarik İçin Hazır",
     focusP1:
-      "Yokohama motor yağlarının distribütörlüğünü yaparken uluslararası alıcıları konteyner siparişi, esnek tedarik ve ihracat dokümantasyonuyla destekliyoruz.",
+      "motor yağlarının distribütörlüğünü yaparken uluslararası alıcıları konteyner siparişi, esnek tedarik ve ihracat dokümantasyonuyla destekliyoruz.",
     focusP2:
       "Ekibimiz; ürün ve tedarik formatlarını her pazara uygun hale getirmek için distribütörler, toptancılar, filolar ve endüstriyel alıcılarla çalışır.",
     partnerCta: "MODEL GRUP ile İş Ortağı Olun",
@@ -466,7 +301,7 @@ const tr: UIStrings = {
     responseTime: "Yanıt Süresi",
     responseTimeValue: "Genellikle 1–2 iş günü içinde",
     helpText:
-      "İster distribütör, ister toptancı, ithalatçı veya filo operatörü olun, ihtiyaçlarınızı paylaşın; ekibimiz pazarınıza uygun Yokohama ürünlerini ve ambalajı eşleştirecektir.",
+      "İster distribütör, ister toptancı, ithalatçı veya filo operatörü olun, ihtiyaçlarınızı paylaşın; ekibimiz pazarınıza uygun ürünlerini ve ambalajı eşleştirecektir.",
   },
   exportPage: {
     heroEyebrow: "İhracat ve Toptan",
@@ -538,11 +373,10 @@ const tr: UIStrings = {
     viewProducts: "Ürünleri görüntüle",
   },
   imgAlt: {
-    heroProducts: "Sıcak krem tonlu endüstriyel bir alanda sergilenen YOKOHAMA motor yağları",
-    flagshipFamily: "Yokohama amiral ürün ailesi sergisi",
-    yokohamaFactory: "Yokohama Motor Oil üretim tesisi",
+    heroProducts: "Sıcak krem tonlu endüstriyel bir alanda sergilenen motor yağları",
+    flagshipFamily: "amiral ürün ailesi sergisi",
     exportWarehouse: "Varillerle dolu uluslararası madeni yağ ihracat deposu",
-    productDisplay: "Yokohama madeni yağ ürün sergisi",
+    productDisplay: "madeni yağ ürün sergisi",
   },
   blogPage: {
     heroTitle: "Teknik Kaynaklar",
@@ -585,28 +419,14 @@ const ru: UIStrings = {
   },
   hero: {
     badge: "Международный экспорт смазочных материалов",
-    titlePre: "Масляные решения YOKOHAMA для",
+    titlePre: "Масляные решения для",
     titleHighlight: "Дистрибьюторов и оптовиков",
     subtitle:
-      "MODEL GRUP поставляет моторные масла YOKOHAMA и сопутствующие автомобильные жидкости для дистрибьюторов, оптовиков, автопарков и международных покупателей.",
+      "MODEL GRUP поставляет моторные масла и сопутствующие автомобильные жидкости для дистрибьюторов, оптовиков, автопарков и международных покупателей.",
     requestQuote: "Запросить цену",
-    exploreYokohama: "Изучить продукты YOKOHAMA",
     bulletBulk: "Навалом и в контейнерах",
     bulletPackaging: "Гибкая упаковка",
     bulletExport: "Готово к экспорту",
-  },
-  flagship: {
-    badge: "Дистрибьюторский бренд",
-    body: "MODEL GRUP — официальный дистрибьютор моторных масел Yokohama на Ближнем Востоке и в Европе. Ассортимент моторных масел охватывает легковые автомобили, тяжелый транспорт, промышленность, судоходство и сельское хозяйство.",
-    becomeDistributor: "Стать дистрибьютором",
-    viewRange: "Посмотреть линейку Yokohama",
-    badges: [
-      "Официальный дистрибьютор моторных масел",
-      "Широкий ассортимент",
-      "Готово к экспорту",
-      "Техническая поддержка",
-      "Долгосрочные поставки",
-    ],
   },
   exportHome: {
     eyebrow: "Экспорт и опт",
@@ -637,13 +457,13 @@ const ru: UIStrings = {
   },
   about: {
     heroEyebrow: "О MODEL GRUP",
-    heroTitle: "Официальный дистрибьютор моторных масел Yokohama",
+    heroTitle: "Международные поставки смазочных материалов",
     heroSubtitle:
-      "MODEL GRUP — официальный дистрибьютор моторных масел Yokohama на Ближнем Востоке и в Европе.",
+      "MODEL GRUP поставляет смазочные материалы дистрибьюторам, оптовикам и международным покупателям.",
     focusEyebrow: "Наш фокус",
     focusTitle: "Создано для международных поставок",
     focusP1:
-      "Мы дистрибутируем моторные масла Yokohama и поддерживаем международных покупателей контейнерными заказами, гибкими поставками и экспортной документацией.",
+      "Мы дистрибутируем моторные масла и поддерживаем международных покупателей контейнерными заказами, гибкими поставками и экспортной документацией.",
     focusP2: "Наша команда помогает подобрать продукцию и формат поставки для каждого рынка.",
     partnerCta: "Стать партнёром MODEL GRUP",
     whyEyebrow: "Почему MODEL GRUP",
@@ -662,7 +482,7 @@ const ru: UIStrings = {
     responseTime: "Время ответа",
     responseTimeValue: "Обычно в течение 1–2 рабочих дней",
     helpText:
-      "Являетесь ли вы дистрибьютором, оптовиком, импортёром или оператором автопарка, поделитесь своими требованиями, и наша команда подберёт правильные продукты Yokohama и упаковку для вашего рынка.",
+      "Являетесь ли вы дистрибьютором, оптовиком, импортёром или оператором автопарка, поделитесь своими требованиями, и наша команда подберёт правильные продукты и упаковку для вашего рынка.",
   },
   exportPage: {
     heroEyebrow: "Экспорт и опт",
@@ -736,11 +556,10 @@ const ru: UIStrings = {
     viewProducts: "Смотреть продукты",
   },
   imgAlt: {
-    heroProducts: "Моторные масла YOKOHAMA в промышленном шоуруме тёплого кремового оттенка",
-    flagshipFamily: "Витрина флагманского семейства смазочных материалов Yokohama",
-    yokohamaFactory: "Производственное предприятие Yokohama Motor Oil",
+    heroProducts: "Моторные масла в промышленном шоуруме тёплого кремового оттенка",
+    flagshipFamily: "Витрина флагманского семейства смазочных материалов ",
     exportWarehouse: "Международный склад экспорта смазочных материалов с бочками масла",
-    productDisplay: "Витрина смазочных материалов Yokohama",
+    productDisplay: "Витрина смазочных материалов ",
   },
   blogPage: {
     heroTitle: "Технические ресурсы",
@@ -783,28 +602,14 @@ const fa: UIStrings = {
   },
   hero: {
     badge: "صادرات بین‌المللی روانکار",
-    titlePre: "راهکارهای روغن YOKOHAMA برای",
+    titlePre: "راهکارهای روغن برای",
     titleHighlight: "توزیع‌کنندگان و عمده‌فروشان",
     subtitle:
-      "MODEL GRUP روغن‌های موتور YOKOHAMA و سیالات تکمیلی خودرو را برای توزیع‌کنندگان، عمده‌فروشان، ناوگان‌ها و خریداران بین‌المللی تأمین می‌کند.",
+      "MODEL GRUP روغن‌های موتور و سیالات تکمیلی خودرو را برای توزیع‌کنندگان، عمده‌فروشان، ناوگان‌ها و خریداران بین‌المللی تأمین می‌کند.",
     requestQuote: "درخواست قیمت",
-    exploreYokohama: "مشاهده محصولات YOKOHAMA",
     bulletBulk: "تأمین فله و کانتینری",
     bulletPackaging: "بسته‌بندی انعطاف‌پذیر",
     bulletExport: "آماده صادرات",
-  },
-  flagship: {
-    badge: "برند تحت توزیع",
-    body: "MODEL GRUP توزیع‌کننده رسمی روغن موتورهای Yokohama در خاورمیانه و اروپا است. سبد روغن موتور آن کاربردهای خودروهای سواری، حمل‌ونقل سنگین، صنعت، دریانوردی و کشاورزی را پوشش می‌دهد.",
-    becomeDistributor: "درخواست نمایندگی",
-    viewRange: "مشاهده محصولات Yokohama",
-    badges: [
-      "توزیع‌کننده رسمی روغن موتور",
-      "سبد گسترده محصولات",
-      "آماده صادرات",
-      "پشتیبانی فنی",
-      "تأمین بلندمدت",
-    ],
   },
   exportHome: {
     eyebrow: "صادرات و عمده‌فروشی",
@@ -835,12 +640,12 @@ const fa: UIStrings = {
   },
   about: {
     heroEyebrow: "درباره MODEL GRUP",
-    heroTitle: "توزیع‌کننده رسمی روغن موتور Yokohama",
-    heroSubtitle: "MODEL GRUP توزیع‌کننده رسمی روغن موتورهای Yokohama در خاورمیانه و اروپا است.",
+    heroTitle: "تأمین جهانی روانکارها",
+    heroSubtitle: "MODEL GRUP روانکارها را برای توزیع‌کنندگان، عمده‌فروشان و خریداران بین‌المللی تأمین می‌کند.",
     focusEyebrow: "تمرکز ما",
     focusTitle: "آماده برای تأمین بین‌المللی",
     focusP1:
-      "ما روغن موتورهای Yokohama را توزیع می‌کنیم و با سفارش کانتینری، تأمین انعطاف‌پذیر و اسناد صادراتی از خریداران بین‌المللی پشتیبانی می‌کنیم.",
+      "ما روغن موتورهای را توزیع می‌کنیم و با سفارش کانتینری، تأمین انعطاف‌پذیر و اسناد صادراتی از خریداران بین‌المللی پشتیبانی می‌کنیم.",
     focusP2: "تیم ما برای انتخاب محصول و روش تأمین مناسب هر بازار با شرکای تجاری همکاری می‌کند.",
     partnerCta: "همکاری با MODEL GRUP",
     whyEyebrow: "چرا MODEL GRUP",
@@ -859,7 +664,7 @@ const fa: UIStrings = {
     responseTime: "زمان پاسخ",
     responseTimeValue: "معمولاً ظرف ۱–۲ روز کاری",
     helpText:
-      "چه توزیع‌کننده، عمده‌فروش، واردکننده یا اپراتور ناوگان باشید، نیازهای خود را با ما در میان بگذارید؛ تیم ما محصولات و بسته‌بندی مناسب Yokohama را برای بازار شما تطبیق خواهد داد.",
+      "چه توزیع‌کننده، عمده‌فروش، واردکننده یا اپراتور ناوگان باشید، نیازهای خود را با ما در میان بگذارید؛ تیم ما محصولات و بسته‌بندی مناسب را برای بازار شما تطبیق خواهد داد.",
   },
   exportPage: {
     heroEyebrow: "صادرات و عمده‌فروشی",
@@ -931,11 +736,10 @@ const fa: UIStrings = {
     viewProducts: "مشاهده محصولات",
   },
   imgAlt: {
-    heroProducts: "روغن‌های موتور YOKOHAMA در یک نمایشگاه صنعتی با رنگ کرم گرم",
-    flagshipFamily: "نمایش خانواده محصولات پرچم‌دار روان‌کننده Yokohama",
-    yokohamaFactory: "تأسیسات تولیدی روغن موتور Yokohama",
+    heroProducts: "روغن‌های موتور در یک نمایشگاه صنعتی با رنگ کرم گرم",
+    flagshipFamily: "نمایش خانواده محصولات پرچم‌دار روان‌کننده ",
     exportWarehouse: "انبار بین‌المللی صادرات روان‌کننده با بشکه‌های روغن",
-    productDisplay: "نمایش محصول روان‌کننده Yokohama",
+    productDisplay: "نمایش محصول روان‌کننده ",
   },
   blogPage: {
     heroTitle: "منابع فنی",
@@ -977,28 +781,14 @@ const ar: UIStrings = {
   },
   hero: {
     badge: "تصدير دولي للمواد التشحيمية",
-    titlePre: "حلول زيوت YOKOHAMA لـ",
+    titlePre: "حلول زيوت لـ",
     titleHighlight: "الموزعين وتجار الجملة",
     subtitle:
-      "تورد MODEL GRUP زيوت محركات YOKOHAMA وسوائل السيارات المكملة للموزعين وتجار الجملة والأساطيل والمشترين الدوليين.",
+      "تورد MODEL GRUP زيوت محركات وسوائل السيارات المكملة للموزعين وتجار الجملة والأساطيل والمشترين الدوليين.",
     requestQuote: "طلب عرض سعر",
-    exploreYokohama: "استكشاف منتجات YOKOHAMA",
     bulletBulk: "توريد بالجملة والحاويات",
     bulletPackaging: "تغليف مرن",
     bulletExport: "جاهز للتصدير",
-  },
-  flagship: {
-    badge: "علامتنا الموزعة",
-    body: "MODEL GRUP هي الموزع المعتمد لزيوت محركات Yokohama في الشرق الأوسط وأوروبا. تغطي مجموعة زيوت المحركات سيارات الركاب والنقل الثقيل والصناعة والعمليات البحرية والزراعة.",
-    becomeDistributor: "كن موزعاً",
-    viewRange: "شاهد مجموعة Yokohama",
-    badges: [
-      "الموزع المعتمد لزيوت المحركات",
-      "مجموعة واسعة",
-      "جاهز للتصدير",
-      "دعم فني",
-      "توريد طويل الأمد",
-    ],
   },
   exportHome: {
     eyebrow: "التصدير والجملة",
@@ -1029,12 +819,12 @@ const ar: UIStrings = {
   },
   about: {
     heroEyebrow: "عن MODEL GRUP",
-    heroTitle: "الموزع المعتمد لزيوت محركات Yokohama",
-    heroSubtitle: "MODEL GRUP هي الموزع المعتمد لزيوت محركات Yokohama في الشرق الأوسط وأوروبا.",
+    heroTitle: "توريد عالمي لزيوت التشحيم",
+    heroSubtitle: "توفر MODEL GRUP زيوت التشحيم للموزعين وتجار الجملة والمشترين الدوليين.",
     focusEyebrow: "تركيزنا",
     focusTitle: "جاهزون للتوريد الدولي",
     focusP1:
-      "نوزع زيوت محركات Yokohama وندعم المشترين الدوليين بطلبات الحاويات والتوريد المرن ووثائق التصدير.",
+      "نوزع زيوت محركات وندعم المشترين الدوليين بطلبات الحاويات والتوريد المرن ووثائق التصدير.",
     focusP2: "يعمل فريقنا مع الشركاء لاختيار المنتجات وصيغ التوريد الملائمة لكل سوق.",
     partnerCta: "كن شريكاً لـ MODEL GRUP",
     whyEyebrow: "لماذا MODEL GRUP",
@@ -1052,7 +842,7 @@ const ar: UIStrings = {
     responseTime: "وقت الاستجابة",
     responseTimeValue: "عادةً خلال 1–2 يوم عمل",
     helpText:
-      "سواء كنت موزعاً أو تاجر جملة أو مستورداً أو مشغّل أسطول، شاركنا متطلباتك وسيطابق فريقنا منتجات Yokohama والتغليف المناسب لسوقك.",
+      "سواء كنت موزعاً أو تاجر جملة أو مستورداً أو مشغّل أسطول، شاركنا متطلباتك وسيطابق فريقنا منتجات والتغليف المناسب لسوقك.",
   },
   exportPage: {
     heroEyebrow: "التصدير والجملة",
@@ -1124,11 +914,10 @@ const ar: UIStrings = {
     viewProducts: "عرض المنتجات",
   },
   imgAlt: {
-    heroProducts: "زيوت محركات YOKOHAMA معروضة في صالة صناعية بدرجات كريمية دافئة",
-    flagshipFamily: "عرض عائلة منتجات Yokohama الرائدة لمواد التشحيم",
-    yokohamaFactory: "منشأة إنتاج زيوت محركات Yokohama",
+    heroProducts: "زيوت محركات معروضة في صالة صناعية بدرجات كريمية دافئة",
+    flagshipFamily: "عرض عائلة منتجات الرائدة لمواد التشحيم",
     exportWarehouse: "مستودع دولي لتصدير مواد التشحيم مع براميل الزيت",
-    productDisplay: "عرض منتج مواد التشحيم Yokohama",
+    productDisplay: "عرض منتج مواد التشحيم ",
   },
   blogPage: {
     heroTitle: "الموارد التقنية",
@@ -1170,28 +959,14 @@ const de: UIStrings = {
   },
   hero: {
     badge: "Internationaler Schmierstoff-Export",
-    titlePre: "YOKOHAMA Öllösungen für",
+    titlePre: "Öllösungen für",
     titleHighlight: "Distributoren & Großhändler",
     subtitle:
-      "MODEL GRUP liefert YOKOHAMA Motoröle und ergänzende Fahrzeugflüssigkeiten für Distributoren, Großhändler, Flotten und internationale Käufer.",
+      "MODEL GRUP liefert Motoröle und ergänzende Fahrzeugflüssigkeiten für Distributoren, Großhändler, Flotten und internationale Käufer.",
     requestQuote: "Angebot anfordern",
-    exploreYokohama: "YOKOHAMA Produkte entdecken",
     bulletBulk: "Bulk- & Containerversorgung",
     bulletPackaging: "Flexible Verpackung",
     bulletExport: "Exportbereit",
-  },
-  flagship: {
-    badge: "Vertriebene Marke",
-    body: "MODEL GRUP ist autorisierter Distributor für Yokohama Motoröle im Nahen Osten und in Europa. Das Motorölportfolio bedient Pkw, Schwertransport, Industrie, Schifffahrt und Landwirtschaft.",
-    becomeDistributor: "Distributor werden",
-    viewRange: "Yokohama Sortiment ansehen",
-    badges: [
-      "Autorisierter Motoröl-Distributor",
-      "Breites Sortiment",
-      "Exportbereit",
-      "Technischer Support",
-      "Langfristige Versorgung",
-    ],
   },
   exportHome: {
     eyebrow: "Export & Großhandel",
@@ -1222,13 +997,13 @@ const de: UIStrings = {
   },
   about: {
     heroEyebrow: "Über MODEL GRUP",
-    heroTitle: "Autorisierter Distributor für Yokohama Motoröle",
+    heroTitle: "Internationale Schmierstoffversorgung",
     heroSubtitle:
-      "MODEL GRUP ist autorisierter Distributor für Yokohama Motoröle im Nahen Osten und in Europa.",
+      "MODEL GRUP beliefert Distributoren, Großhändler und internationale Käufer mit Schmierstoffen.",
     focusEyebrow: "Unser Fokus",
     focusTitle: "Für internationale Versorgung ausgelegt",
     focusP1:
-      "Wir vertreiben Yokohama Motoröle und unterstützen internationale Käufer mit Containerbestellungen, flexibler Versorgung und Exportdokumentation.",
+      "Wir vertreiben Motoröle und unterstützen internationale Käufer mit Containerbestellungen, flexibler Versorgung und Exportdokumentation.",
     focusP2: "Unser Team stimmt Produkte und Lieferformate auf die Anforderungen jedes Marktes ab.",
     partnerCta: "Partner von MODEL GRUP werden",
     whyEyebrow: "Warum MODEL GRUP",
@@ -1321,11 +1096,10 @@ const de: UIStrings = {
     viewProducts: "Produkte ansehen",
   },
   imgAlt: {
-    heroProducts: "YOKOHAMA Motoröle in einem warmen cremefarbenen Industrie-Showroom",
-    flagshipFamily: "Präsentation der Yokohama Flaggschiff-Schmierstoff-Produktfamilie",
-    yokohamaFactory: "Produktionsanlage von Yokohama Motor Oil",
+    heroProducts: "Motoröle in einem warmen cremefarbenen Industrie-Showroom",
+    flagshipFamily: "Präsentation der Flaggschiff-Schmierstoff-Produktfamilie",
     exportWarehouse: "Internationales Schmierstoff-Exportlager mit Ölfässern",
-    productDisplay: "Yokohama Schmierstoff-Produktpräsentation",
+    productDisplay: "Schmierstoff-Produktpräsentation",
   },
   blogPage: {
     heroTitle: "Technische Ressourcen",
@@ -1368,28 +1142,14 @@ const fr: UIStrings = {
   },
   hero: {
     badge: "Export international de lubrifiants",
-    titlePre: "Solutions YOKOHAMA pour",
+    titlePre: "Solutions pour",
     titleHighlight: "Distributeurs & Grossistes",
     subtitle:
-      "MODEL GRUP fournit des huiles moteur YOKOHAMA et des fluides automobiles complémentaires aux distributeurs, grossistes, flottes et acheteurs internationaux.",
+      "MODEL GRUP fournit des huiles moteur et des fluides automobiles complémentaires aux distributeurs, grossistes, flottes et acheteurs internationaux.",
     requestQuote: "Demander un devis",
-    exploreYokohama: "Explorer les produits YOKOHAMA",
     bulletBulk: "Fourniture en vrac & container",
     bulletPackaging: "Emballage flexible",
     bulletExport: "Prêt à l'export",
-  },
-  flagship: {
-    badge: "Marque distribuée",
-    body: "MODEL GRUP est le distributeur agréé des huiles moteur Yokohama au Moyen-Orient et en Europe. La gamme d'huiles moteur couvre les véhicules particuliers, le transport lourd, l'industrie, le maritime et l'agriculture.",
-    becomeDistributor: "Devenir distributeur",
-    viewRange: "Voir la gamme Yokohama",
-    badges: [
-      "Distributeur agréé d'huiles moteur",
-      "Large gamme",
-      "Prêt à l'export",
-      "Support technique",
-      "Approvisionnement durable",
-    ],
   },
   exportHome: {
     eyebrow: "Export & Gros",
@@ -1420,13 +1180,13 @@ const fr: UIStrings = {
   },
   about: {
     heroEyebrow: "À propos de MODEL GRUP",
-    heroTitle: "Distributeur agréé des huiles moteur Yokohama",
+    heroTitle: "Approvisionnement international en lubrifiants",
     heroSubtitle:
-      "MODEL GRUP est le distributeur agréé des huiles moteur Yokohama au Moyen-Orient et en Europe.",
+      "MODEL GRUP fournit des lubrifiants aux distributeurs, grossistes et acheteurs internationaux.",
     focusEyebrow: "Notre priorité",
     focusTitle: "Conçu pour l'approvisionnement international",
     focusP1:
-      "Nous distribuons les huiles moteur Yokohama et accompagnons les acheteurs internationaux avec les commandes en conteneur, l'approvisionnement flexible et la documentation d'exportation.",
+      "Nous distribuons les huiles moteur et accompagnons les acheteurs internationaux avec les commandes en conteneur, l'approvisionnement flexible et la documentation d'exportation.",
     focusP2:
       "Notre équipe adapte les produits et formats d'approvisionnement aux besoins de chaque marché.",
     partnerCta: "Devenir partenaire de MODEL GRUP",
@@ -1521,11 +1281,10 @@ const fr: UIStrings = {
   },
   imgAlt: {
     heroProducts:
-      "Huiles moteur YOKOHAMA présentées dans un showroom industriel aux tons crème chauds",
-    flagshipFamily: "Présentation de la gamme phare de lubrifiants Yokohama",
-    yokohamaFactory: "Site de production des huiles moteur Yokohama",
+      "Huiles moteur présentées dans un showroom industriel aux tons crème chauds",
+    flagshipFamily: "Présentation de la gamme phare de lubrifiants ",
     exportWarehouse: "Entrepôt international d'exportation de lubrifiants avec fûts d'huile",
-    productDisplay: "Présentation de produits lubrifiants Yokohama",
+    productDisplay: "Présentation de produits lubrifiants ",
   },
   blogPage: {
     heroTitle: "Ressources techniques",
@@ -1549,7 +1308,6 @@ export type PageKey =
   | "contact"
   | "export"
   | "industries"
-  | "yokohama"
   | "catalogs"
   | "blog";
 
@@ -1567,16 +1325,16 @@ function pageMeta(title: string, description: string): PageMeta {
 export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
   en: {
     home: pageMeta(
-      "MODEL GRUP | Yokohama Lubricants for Export",
-      "Yokohama motor oils for distributors, wholesalers and international buyers.",
+      "MODEL GRUP | Lubricants for Export",
+      "motor oils for distributors, wholesalers and international buyers.",
     ),
     about: pageMeta(
       "About MODEL GRUP",
-      "Authorized distributor of Yokohama motor oils for the Middle East and Europe.",
+      "International lubricant supply for distributors, wholesalers and buyers.",
     ),
     contact: pageMeta(
       "Request a Quote | MODEL GRUP",
-      "Contact MODEL GRUP for Yokohama products and wholesale export supply.",
+      "Contact MODEL GRUP for products and wholesale export supply.",
     ),
     export: pageMeta(
       "Export & Wholesale | MODEL GRUP",
@@ -1586,13 +1344,9 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
       "Industries | MODEL GRUP",
       "Lubricant solutions for automotive, industrial, fleet, agriculture and marine operations.",
     ),
-    yokohama: pageMeta(
-      "Yokohama Motor Oil & Engine Lubricants | MODEL GRUP",
-      "Explore Yokohama engine oils by SAE grade: passenger car, diesel and motorcycle motor oils. Contact MODEL GRUP for wholesale supply in Europe and the Middle East.",
-    ),
     catalogs: pageMeta(
-      "Yokohama Catalogues | MODEL GRUP",
-      "Download the official Yokohama motor oil and VOLT battery catalogues.",
+      "Catalogues | MODEL GRUP",
+      "Contact MODEL GRUP for lubricant supply information.",
     ),
     blog: pageMeta(
       "Blog | MODEL GRUP",
@@ -1601,16 +1355,16 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
   },
   tr: {
     home: pageMeta(
-      "MODEL GRUP | İhracat için Yokohama Yağları",
-      "Distribütörler, toptancılar ve uluslararası alıcılar için Yokohama motor yağları.",
+      "MODEL GRUP | İhracat için Yağları",
+      "Distribütörler, toptancılar ve uluslararası alıcılar için motor yağları.",
     ),
     about: pageMeta(
       "MODEL GRUP Hakkında",
-      "Orta Doğu ve Avrupa için Yokohama motor yağları yetkili distribütörü.",
+      "Distribütörler, toptancılar ve uluslararası alıcılar için yağ tedariki.",
     ),
     contact: pageMeta(
       "Teklif Al | MODEL GRUP",
-      "Yokohama ürünleri ve toptan ihracat tedariği için MODEL GRUP ile iletişime geçin.",
+      "ürünleri ve toptan ihracat tedariği için MODEL GRUP ile iletişime geçin.",
     ),
     export: pageMeta(
       "İhracat ve Toptan | MODEL GRUP",
@@ -1620,13 +1374,9 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
       "Sektörler | MODEL GRUP",
       "Otomotiv, endüstri, filo, tarım ve denizcilik için yağ çözümleri.",
     ),
-    yokohama: pageMeta(
-      "Yokohama Motor Yağı | Yetkili Distribütör MODEL GRUP",
-      "Yokohama binek araç, dizel ve motosiklet motor yağlarını viskoziteye göre inceleyin. MODEL GRUP'tan toptan yağ fiyatı, katalog ve ihracat teklifi alın.",
-    ),
     catalogs: pageMeta(
-      "Yokohama Katalogları | MODEL GRUP",
-      "Resmi Yokohama motor yağı ve VOLT akü kataloglarını indirin.",
+      "Katalogları | MODEL GRUP",
+      "Yağ tedariği hakkında bilgi için MODEL GRUP ile iletişime geçin.",
     ),
     blog: pageMeta(
       "Blog | MODEL GRUP",
@@ -1635,16 +1385,16 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
   },
   ru: {
     home: pageMeta(
-      "MODEL GRUP | Смазочные материалы Yokohama для экспорта",
-      "Моторные масла Yokohama для международных дистрибьюторов и оптовиков.",
+      "MODEL GRUP | Смазочные материалы для экспорта",
+      "Моторные масла для международных дистрибьюторов и оптовиков.",
     ),
     about: pageMeta(
       "О MODEL GRUP",
-      "Официальный дистрибьютор моторных масел Yokohama на Ближнем Востоке и в Европе.",
+      "Поставки смазочных материалов для дистрибьюторов, оптовиков и международных покупателей.",
     ),
     contact: pageMeta(
       "Запросить предложение | MODEL GRUP",
-      "Свяжитесь с MODEL GRUP по продукции Yokohama и оптовым экспортным поставкам.",
+      "Свяжитесь с MODEL GRUP по продукции и оптовым экспортным поставкам.",
     ),
     export: pageMeta(
       "Экспорт и оптовые поставки | MODEL GRUP",
@@ -1654,13 +1404,9 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
       "Отрасли | MODEL GRUP",
       "Смазочные решения для транспорта, промышленности, сельского хозяйства и флота.",
     ),
-    yokohama: pageMeta(
-      "Моторные масла Yokohama | Официальный дистрибьютор MODEL GRUP",
-      "Откройте моторные масла Yokohama от MODEL GRUP для Ближнего Востока и Европы.",
-    ),
     catalogs: pageMeta(
-      "Каталоги Yokohama | MODEL GRUP",
-      "Скачайте официальные каталоги моторных масел Yokohama и аккумуляторов VOLT.",
+      "Каталоги | MODEL GRUP",
+      "Свяжитесь с MODEL GRUP по вопросам поставок смазочных материалов.",
     ),
     blog: pageMeta(
       "Блог | MODEL GRUP",
@@ -1669,16 +1415,16 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
   },
   fa: {
     home: pageMeta(
-      "MODEL GRUP | روانکارهای Yokohama برای صادرات",
-      "روغن موتورهای Yokohama برای توزیع‌کنندگان و خریداران بین‌المللی.",
+      "MODEL GRUP | روانکارهای برای صادرات",
+      "روغن موتورهای برای توزیع‌کنندگان و خریداران بین‌المللی.",
     ),
     about: pageMeta(
       "درباره MODEL GRUP",
-      "توزیع‌کننده رسمی روغن موتور Yokohama در خاورمیانه و اروپا.",
+      "تأمین روانکار برای توزیع‌کنندگان و خریداران بین‌المللی.",
     ),
     contact: pageMeta(
       "درخواست قیمت | MODEL GRUP",
-      "برای محصولات Yokohama و تأمین صادراتی با MODEL GRUP تماس بگیرید.",
+      "برای محصولات و تأمین صادراتی با MODEL GRUP تماس بگیرید.",
     ),
     export: pageMeta(
       "صادرات و عمده‌فروشی | MODEL GRUP",
@@ -1688,28 +1434,24 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
       "صنایع | MODEL GRUP",
       "راهکارهای روانکاری برای خودرو، صنعت، ناوگان، کشاورزی و دریانوردی.",
     ),
-    yokohama: pageMeta(
-      "روغن موتور Yokohama | توزیع‌کننده رسمی MODEL GRUP",
-      "روغن موتورهای Yokohama را با توزیع MODEL GRUP در خاورمیانه و اروپا مشاهده کنید.",
-    ),
     catalogs: pageMeta(
-      "کاتالوگ‌های Yokohama | MODEL GRUP",
-      "کاتالوگ‌های رسمی روغن موتور Yokohama و باتری VOLT را دانلود کنید.",
+      "کاتالوگ‌های | MODEL GRUP",
+      "برای اطلاعات تأمین روانکار با MODEL GRUP تماس بگیرید.",
     ),
     blog: pageMeta("وبلاگ | MODEL GRUP", "راهنماهای فنی روانکار و منابع صنعتی MODEL GRUP."),
   },
   ar: {
     home: pageMeta(
-      "MODEL GRUP | زيوت Yokohama للتصدير",
-      "زيوت محركات Yokohama للموزعين وتجار الجملة والمشترين الدوليين.",
+      "MODEL GRUP | زيوت للتصدير",
+      "زيوت محركات للموزعين وتجار الجملة والمشترين الدوليين.",
     ),
     about: pageMeta(
       "عن MODEL GRUP",
-      "الموزع المعتمد لزيوت محركات Yokohama في الشرق الأوسط وأوروبا.",
+      "توريد زيوت التشحيم للموزعين وتجار الجملة والمشترين الدوليين.",
     ),
     contact: pageMeta(
       "طلب عرض سعر | MODEL GRUP",
-      "تواصل مع MODEL GRUP لمنتجات Yokohama والتوريد بالجملة للتصدير.",
+      "تواصل مع MODEL GRUP لمنتجات والتوريد بالجملة للتصدير.",
     ),
     export: pageMeta(
       "التصدير والجملة | MODEL GRUP",
@@ -1719,28 +1461,24 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
       "القطاعات | MODEL GRUP",
       "حلول زيوت للسيارات والصناعة والأساطيل والزراعة والبحرية.",
     ),
-    yokohama: pageMeta(
-      "زيوت محركات Yokohama | الموزع المعتمد MODEL GRUP",
-      "استكشف زيوت محركات Yokohama التي توزعها MODEL GRUP في الشرق الأوسط وأوروبا.",
-    ),
     catalogs: pageMeta(
-      "كتالوجات Yokohama | MODEL GRUP",
-      "حمّل الكتالوجات الرسمية لزيوت محركات Yokohama وبطاريات VOLT.",
+      "كتالوجات | MODEL GRUP",
+      "تواصل مع MODEL GRUP للاستفسار عن توريد زيوت التشحيم.",
     ),
     blog: pageMeta("المدونة | MODEL GRUP", "أدلة فنية للزيوت وموارد صناعية من MODEL GRUP."),
   },
   de: {
     home: pageMeta(
-      "MODEL GRUP | Yokohama Schmierstoffe für den Export",
-      "Yokohama Motoröle für Distributoren, Großhändler und internationale Käufer.",
+      "MODEL GRUP | Schmierstoffe für den Export",
+      "Motoröle für Distributoren, Großhändler und internationale Käufer.",
     ),
     about: pageMeta(
       "Über MODEL GRUP",
-      "Autorisierter Distributor für Yokohama Motoröle im Nahen Osten und in Europa.",
+      "Schmierstoffversorgung für Distributoren, Großhändler und internationale Käufer.",
     ),
     contact: pageMeta(
       "Angebot anfordern | MODEL GRUP",
-      "Kontaktieren Sie MODEL GRUP für Yokohama Produkte und Exportversorgung.",
+      "Kontaktieren Sie MODEL GRUP für Produkte und Exportversorgung.",
     ),
     export: pageMeta(
       "Export & Großhandel | MODEL GRUP",
@@ -1750,13 +1488,9 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
       "Branchen | MODEL GRUP",
       "Schmierstofflösungen für Automotive, Industrie, Flotten, Landwirtschaft und Marine.",
     ),
-    yokohama: pageMeta(
-      "Yokohama Motoröle | Autorisierter Distributor MODEL GRUP",
-      "Entdecken Sie Yokohama Motoröle von MODEL GRUP für den Nahen Osten und Europa.",
-    ),
     catalogs: pageMeta(
-      "Yokohama Kataloge | MODEL GRUP",
-      "Laden Sie die offiziellen Kataloge für Yokohama Motoröle und VOLT Batterien herunter.",
+      "Kataloge | MODEL GRUP",
+      "Kontaktieren Sie MODEL GRUP für Informationen zur Schmierstoffversorgung.",
     ),
     blog: pageMeta(
       "Blog | MODEL GRUP",
@@ -1765,16 +1499,16 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
   },
   fr: {
     home: pageMeta(
-      "MODEL GRUP | Lubrifiants Yokohama pour l'export",
-      "Huiles moteur Yokohama pour distributeurs, grossistes et acheteurs internationaux.",
+      "MODEL GRUP | Lubrifiants pour l'export",
+      "Huiles moteur pour distributeurs, grossistes et acheteurs internationaux.",
     ),
     about: pageMeta(
       "À propos de MODEL GRUP",
-      "Distributeur agréé des huiles moteur Yokohama au Moyen-Orient et en Europe.",
+      "Approvisionnement en lubrifiants pour distributeurs, grossistes et acheteurs internationaux.",
     ),
     contact: pageMeta(
       "Demander un devis | MODEL GRUP",
-      "Contactez MODEL GRUP pour les produits Yokohama et l'approvisionnement export.",
+      "Contactez MODEL GRUP pour les produits et l'approvisionnement export.",
     ),
     export: pageMeta(
       "Export & Gros | MODEL GRUP",
@@ -1784,13 +1518,9 @@ export const PAGE_META: Record<Locale, Record<PageKey, PageMeta>> = {
       "Secteurs | MODEL GRUP",
       "Solutions lubrifiantes pour l'automobile, l'industrie, les flottes, l'agriculture et le maritime.",
     ),
-    yokohama: pageMeta(
-      "Huiles moteur Yokohama | Distributeur agréé MODEL GRUP",
-      "Découvrez les huiles moteur Yokohama distribuées par MODEL GRUP au Moyen-Orient et en Europe.",
-    ),
     catalogs: pageMeta(
-      "Catalogues Yokohama | MODEL GRUP",
-      "Téléchargez les catalogues officiels des huiles moteur Yokohama et des batteries VOLT.",
+      "Catalogues | MODEL GRUP",
+      "Contactez MODEL GRUP pour toute information sur l'approvisionnement en lubrifiants.",
     ),
     blog: pageMeta(
       "Blog | MODEL GRUP",

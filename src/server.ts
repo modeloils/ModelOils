@@ -24,13 +24,7 @@ function redirectTarget(requestUrl: URL): string | undefined {
     : requestUrl.pathname;
 
   let targetPath: string | undefined;
-  if (path === "/products" || path === "/products/yokohamabasically") {
-    targetPath = "/yokohama";
-  } else if (path === "/products/yokohama") {
-    targetPath = "/yokohama";
-  } else if (path.startsWith("/products/yokohama/")) {
-    targetPath = `/yokohama/${path.slice("/products/yokohama/".length)}`;
-  } else if (path === "/media") {
+  if (path === "/media") {
     targetPath = "/blog";
   }
 

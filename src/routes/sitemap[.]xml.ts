@@ -3,9 +3,6 @@ import type {} from "@tanstack/react-start";
 import { getBlogArticles } from "@/lib/blog-data";
 import { SITE_URL } from "@/lib/i18n";
 import { LOCALES } from "@/lib/i18n/types";
-import { YOKOHAMA_CATEGORY_DEFINITIONS } from "@/lib/yokohama-categories";
-import { getYokohamaSubcategorySlugs } from "@/lib/yokohama-products";
-import { YOKOHAMA_PRODUCTS } from "@/lib/yokohama-products.generated";
 
 interface SitemapEntry {
   path: string;
@@ -33,8 +30,6 @@ export const Route = createFileRoute("/sitemap.xml")({
       GET: async () => {
         const staticPages: SitemapEntry[] = [
           { path: "/", changefreq: "weekly", priority: "1.0" },
-          { path: "/yokohama", changefreq: "weekly", priority: "0.9" },
-          { path: "/catalogs", changefreq: "monthly", priority: "0.8" },
           { path: "/industries", changefreq: "monthly", priority: "0.7" },
           { path: "/export", changefreq: "monthly", priority: "0.8" },
           { path: "/about", changefreq: "monthly", priority: "0.6" },
@@ -43,21 +38,6 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/privacy", changefreq: "monthly", priority: "0.2" },
           { path: "/kvkk", changefreq: "monthly", priority: "0.2" },
         ];
-
-        const categoryPages: SitemapEntry[] = YOKOHAMA_CATEGORY_DEFINITIONS.flatMap(({ slug }) => [
-          { path: `/yokohama/${slug}`, changefreq: "weekly", priority: "0.8" },
-          ...getYokohamaSubcategorySlugs(slug).map((subcategory) => ({
-            path: `/yokohama/${slug}/${subcategory}`,
-            changefreq: "weekly" as const,
-            priority: "0.7",
-          })),
-        ]);
-
-        const productPages: SitemapEntry[] = YOKOHAMA_PRODUCTS.map((product) => ({
-          path: `/yokohama/${product.category}/${product.slug}`,
-          changefreq: "weekly",
-          priority: "0.7",
-        }));
 
         const blogPages: SitemapEntry[] = [
           ...getBlogArticles("en", "general"),
@@ -70,7 +50,7 @@ export const Route = createFileRoute("/sitemap.xml")({
 
         const uniquePages = [
           ...new Map(
-            [...staticPages, ...categoryPages, ...productPages, ...blogPages].map((entry) => [
+            [...staticPages, ...blogPages].map((entry) => [
               entry.path,
               entry,
             ]),

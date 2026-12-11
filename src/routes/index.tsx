@@ -20,9 +20,7 @@ import { SiteLayout } from "@/components/SiteLayout";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Button } from "@/components/ui/button";
 import { LocaleLink, useTranslation, pageHead, type Locale } from "@/lib/i18n";
-import { AUTHORIZED_DISTRIBUTOR_LABEL } from "@/lib/i18n/authorized-distributor";
-import { BRAND_IMAGES } from "@/lib/site-data";
-import heroImg from "@/assets/yokohama-hero-cream.webp";
+import heroImg from "@/assets/export.jpg";
 import exportImg from "@/assets/export.jpg";
 
 export function homeHead(locale: Locale) {
@@ -38,7 +36,6 @@ export function Home() {
   return (
     <SiteLayout>
       <Hero />
-      <Flagship />
       <ExportSection />
       <Industries />
       <WhyUs />
@@ -51,33 +48,12 @@ function Hero() {
   const { t } = useTranslation();
   return (
     <section className="home-hero-cream relative overflow-hidden">
-      <video
-        className="pointer-events-none absolute inset-0 h-full w-full scale-110 object-cover blur-2xl motion-reduce:hidden"
-        src="/model-oils/videos/home-hero-20261001.mp4"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="metadata"
-        aria-hidden="true"
-      />
-      <video
-        className="pointer-events-none absolute inset-0 h-full w-full object-contain object-center lg:object-[90%_center] motion-reduce:hidden"
-        src="/model-oils/videos/home-hero-20261001.mp4"
-        poster={heroImg}
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="metadata"
-        aria-hidden="true"
-      />
       <img
         src={heroImg}
-        alt={t.imgAlt.heroProducts}
+        alt={t.imgAlt.exportWarehouse}
         width={1920}
         height={1080}
-        className="absolute inset-0 hidden h-full w-full object-cover motion-reduce:block"
+        className="absolute inset-0 h-full w-full object-cover"
       />
       <div className="home-hero-overlay absolute inset-0" />
       <div className="tech-grid absolute inset-0 opacity-30" />
@@ -98,14 +74,6 @@ function Hero() {
                 {t.hero.requestQuote} <ArrowRight className="h-5 w-5 rtl:rotate-180" />
               </LocaleLink>
             </Button>
-            <Button
-              asChild
-              variant="outline"
-              size="xl"
-              className="border-primary/50 bg-background/90 text-foreground hover:border-primary hover:bg-primary hover:text-primary-foreground"
-            >
-              <LocaleLink to="/yokohama">{t.hero.exploreYokohama}</LocaleLink>
-            </Button>
           </div>
           <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3 text-sm text-foreground/75">
             <span className="flex items-center gap-2">
@@ -115,61 +83,6 @@ function Hero() {
               <CheckCircle2 className="h-4 w-4 text-primary" /> {t.hero.bulletExport}
             </span>
           </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function Flagship() {
-  const { t, locale } = useTranslation();
-  return (
-    <section className="brand-section-red corporate-section-light relative overflow-hidden border-y border-border py-20 lg:py-28">
-      <div className="tech-grid absolute inset-0 opacity-30" />
-      <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
-        <div>
-          <span className="inline-flex items-center gap-2 rounded-sm bg-[image:var(--gradient-red)] px-2.5 py-1 text-xs font-bold uppercase tracking-wider text-primary-foreground">
-            {AUTHORIZED_DISTRIBUTOR_LABEL[locale]}
-          </span>
-          <h2 className="mt-5 font-display text-4xl font-extrabold tracking-tight text-foreground sm:text-5xl">
-            YOKOHAMA
-          </h2>
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground">
-            {t.flagship.body}
-          </p>
-          <div className="mt-7 flex flex-wrap gap-2">
-            {t.flagship.badges.map((b) => (
-              <span
-                key={b}
-                className="rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-semibold text-primary"
-              >
-                {b}
-              </span>
-            ))}
-          </div>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Button asChild variant="hero" size="lg">
-              <LocaleLink to="/contact">
-                {t.flagship.becomeDistributor} <ArrowRight className="h-4 w-4 rtl:rotate-180" />
-              </LocaleLink>
-            </Button>
-            <Button asChild variant="steel" size="lg">
-              <LocaleLink to="/yokohama" hash="kategorilerimiz">
-                {t.flagship.viewRange}
-              </LocaleLink>
-            </Button>
-          </div>
-        </div>
-        <div className="relative min-h-[22rem] overflow-hidden rounded-2xl border border-border shadow-[var(--shadow-card)] sm:min-h-[28rem] lg:min-h-[31rem]">
-          <img
-            src={BRAND_IMAGES.yokohamaFactory}
-            alt={t.imgAlt.yokohamaFactory}
-            loading="lazy"
-            decoding="async"
-            width={1448}
-            height={1086}
-            className="absolute inset-0 h-full w-full object-cover object-center"
-          />
         </div>
       </div>
     </section>

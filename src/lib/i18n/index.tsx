@@ -17,8 +17,6 @@ const PAGE_PATHS: Record<PageKey, string> = {
   contact: "/contact",
   export: "/export",
   industries: "/industries",
-  yokohama: "/yokohama",
-  catalogs: "/catalogs",
   blog: "/blog",
 };
 

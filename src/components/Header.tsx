@@ -1,14 +1,13 @@
 import { useEffect, useState } from "react";
 import { useRouterState } from "@tanstack/react-router";
-import { Menu, X, Instagram, ShieldCheck } from "lucide-react";
+import { Menu, X, Instagram } from "lucide-react";
 import { CONTACT, NAV_LINKS } from "@/lib/site-data";
 import { LocaleLink, LanguageSwitcher, useTranslation } from "@/lib/i18n";
-import { AUTHORIZED_DISTRIBUTOR_LABEL } from "@/lib/i18n/authorized-distributor";
 import { cn } from "@/lib/utils";
 
 export function Header() {
   const [open, setOpen] = useState(false);
-  const { t, locale } = useTranslation();
+  const { t } = useTranslation();
   const pathname = useRouterState({ select: (state) => state.location.pathname });
 
   useEffect(() => {
@@ -38,19 +37,9 @@ export function Header() {
               className={cn(
                 "relative rounded-md px-2 py-2 text-sm font-medium transition-colors hover:text-primary",
                 l.highlight && "text-foreground",
-                l.brand === "YOKOHAMA" && "brand-nav-yokohama",
               )}
             >
-              {l.brand ? (
-                <span className="flex flex-col items-center leading-none">
-                  <span className="whitespace-nowrap">{l.brand}</span>
-                  <span className="brand-nav-subline mt-0.5 text-[11px] font-semibold">
-                    {t.nav.products}
-                  </span>
-                </span>
-              ) : (
-                t.nav[l.key]
-              )}
+              {t.nav[l.key]}
             </LocaleLink>
           ))}
           <a
@@ -78,13 +67,6 @@ export function Header() {
         </div>
       </div>
 
-      <div className="authorized-distributor-strip border-t border-border/55">
-        <div className="mx-auto flex min-h-9 max-w-7xl items-center justify-center gap-2 px-4 py-1.5 text-center text-[10px] font-bold uppercase tracking-[0.08em] text-foreground/80 sm:px-6 sm:text-xs lg:px-8">
-          <ShieldCheck className="h-4 w-4 shrink-0 text-white" />
-          <span>{AUTHORIZED_DISTRIBUTOR_LABEL[locale]}</span>
-        </div>
-      </div>
-
       {open && (
         <div
           id="mobile-navigation"
@@ -99,19 +81,9 @@ export function Header() {
                 activeProps={{ className: "bg-secondary text-primary" }}
                 className={cn(
                   "flex min-h-[44px] items-center justify-between rounded-md px-3 py-3 text-sm font-medium text-foreground",
-                  l.brand === "YOKOHAMA" && "brand-nav-yokohama",
                 )}
               >
-                {l.brand ? (
-                  <span className="flex flex-col leading-none">
-                    <span className="whitespace-nowrap">{l.brand}</span>
-                    <span className="brand-nav-subline mt-1 text-xs font-semibold">
-                      {t.nav.products}
-                    </span>
-                  </span>
-                ) : (
-                  t.nav[l.key]
-                )}
+                {t.nav[l.key]}
               </LocaleLink>
             ))}
             <a

@@ -76,11 +76,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "MODEL GRUP | Yokohama Lubricants & Motor Oils for Export" },
+      { title: "MODEL GRUP | International Lubricant Export" },
       {
         name: "description",
         content:
-          "MODEL GRUP is the authorized distributor of Yokohama motor oils for the Middle East and Europe.",
+          "MODEL GRUP supplies lubricants to distributors, wholesalers and international buyers.",
       },
       { name: "author", content: "MODEL GRUP" },
       {
@@ -109,10 +109,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           ],
         },
       } as never,
-      { property: "og:title", content: "MODEL GRUP | Yokohama Products for Global Markets" },
+      { property: "og:title", content: "MODEL GRUP | Lubricants for Global Markets" },
       {
         property: "og:description",
-        content: "Authorized Yokohama motor oil distribution for the Middle East and Europe.",
+        content: "International lubricant supply for distributors and wholesale buyers.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

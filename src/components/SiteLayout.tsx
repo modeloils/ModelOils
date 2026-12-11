@@ -29,7 +29,6 @@ function WhatsAppButton() {
 
 export function SiteLayout({ children }: { children: ReactNode }) {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
-  const isYokohamaRoute = /(^|\/)yokohama(?:\/|$)/.test(pathname);
   const isBlogRoute = /(^|\/)blog(?:\/|$)/.test(pathname);
   const isHomeRoute = /^\/(?:tr|ru|fa|ar|de|fr)?\/?$/.test(pathname);
 
@@ -44,9 +43,8 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <div
         className={cn(
           "flex flex-1 flex-col",
-          isYokohamaRoute && "yokohama-theme",
           isHomeRoute && "home-page-cream",
-          !isYokohamaRoute && !isBlogRoute && "model-mix-theme",
+          !isBlogRoute && "model-mix-theme",
         )}
       >
         <main className="flex-1">

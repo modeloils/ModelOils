@@ -19,10 +19,7 @@ export const NAV_LINKS: {
   key: NavKey;
   to: string;
   highlight: boolean;
-  brand?: "YOKOHAMA";
 }[] = [
-  { key: "products", to: "/yokohama", highlight: true, brand: "YOKOHAMA" },
-  { key: "catalogs", to: "/catalogs", highlight: false },
   { key: "industries", to: "/industries", highlight: false },
   { key: "export", to: "/export", highlight: false },
   { key: "about", to: "/about", highlight: false },
@@ -31,16 +28,3 @@ export const NAV_LINKS: {
 ];
 
 export const PACKAGING = ["1L", "3L", "4L", "5L", "7L", "10.5L", "20L", "200L"];
-
-export const BRAND_IMAGES = {
-  yokohama: `${ASSET_BASE}/brands/yokohama-range.jpg`,
-  yokohamaBackground: `${ASSET_BASE}/brands/yokohama-page-bg.png`,
-  yokohamaCover: `${ASSET_BASE}/brands/yokohama-cover.jpg`,
-  yokohamaFactory: `${ASSET_BASE}/brands/yokohama-factory-hero.webp`,
-  yokohamaVolt: `${ASSET_BASE}/brands/yokohama-volt.jpg`,
-} as const;
-
-export const YOKOHAMA_CATALOGS = {
-  motorOil: `${ASSET_BASE}/docs/yokohama/yokohama-motor-oil-catalogue.pdf`,
-  volt: `${ASSET_BASE}/docs/yokohama/yokohama-volt-battery-catalogue.pdf`,
-} as const;

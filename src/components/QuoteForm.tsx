@@ -3,7 +3,6 @@ import { toast } from "sonner";
 import { LocaleLink, useTranslation } from "@/lib/i18n";
 import { getLegalContent } from "@/lib/legal";
 import { PACKAGING } from "@/lib/site-data";
-import { getYokohamaCategoryName, YOKOHAMA_CATEGORY_DEFINITIONS } from "@/lib/yokohama-categories";
 
 export function QuoteForm() {
   const { t, locale } = useTranslation();
@@ -61,27 +60,7 @@ export function QuoteForm() {
       <Field label={t.form.phone} name="phone" type="tel" autoComplete="tel" />
 
       <div className="grid gap-4 sm:grid-cols-2">
-        <div>
-          <label
-            htmlFor="quote-product-interest"
-            className="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-muted-foreground"
-          >
-            {t.form.productInterest}
-          </label>
-          <select
-            id="quote-product-interest"
-            name="product_interest"
-            className="w-full rounded-lg border border-border bg-background px-3 py-2.5 text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-primary/50"
-          >
-            <option value="">{t.form.selectCategory}</option>
-            {YOKOHAMA_CATEGORY_DEFINITIONS.map(({ slug }) => (
-              <option key={slug} value={getYokohamaCategoryName(slug, locale)}>
-                {getYokohamaCategoryName(slug, locale)}
-              </option>
-            ))}
-          </select>
-        </div>
-
+        <Field label={t.form.productInterest} name="product_interest" />
         <div>
           <label
             htmlFor="quote-packaging"

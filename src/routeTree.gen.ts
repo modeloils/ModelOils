@@ -9,14 +9,12 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as YokohamaRouteImport } from './routes/yokohama'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as KvkkRouteImport } from './routes/kvkk'
 import { Route as IndustriesRouteImport } from './routes/industries'
 import { Route as ExportRouteImport } from './routes/export'
 import { Route as ContactRouteImport } from './routes/contact'
-import { Route as CatalogsRouteImport } from './routes/catalogs'
 import { Route as BlogRouteImport } from './routes/blog'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
@@ -26,87 +24,56 @@ import { Route as FrIndexRouteImport } from './routes/fr/index'
 import { Route as FaIndexRouteImport } from './routes/fa/index'
 import { Route as DeIndexRouteImport } from './routes/de/index'
 import { Route as ArIndexRouteImport } from './routes/ar/index'
-import { Route as YokohamaCategoryRouteImport } from './routes/yokohama_.$category'
-import { Route as TrYokohamaRouteImport } from './routes/tr/yokohama'
 import { Route as TrPrivacyRouteImport } from './routes/tr/privacy'
 import { Route as TrKvkkRouteImport } from './routes/tr/kvkk'
 import { Route as TrIndustriesRouteImport } from './routes/tr/industries'
 import { Route as TrExportRouteImport } from './routes/tr/export'
 import { Route as TrContactRouteImport } from './routes/tr/contact'
-import { Route as TrCatalogsRouteImport } from './routes/tr/catalogs'
 import { Route as TrBlogRouteImport } from './routes/tr/blog'
 import { Route as TrAboutRouteImport } from './routes/tr/about'
-import { Route as RuYokohamaRouteImport } from './routes/ru/yokohama'
 import { Route as RuPrivacyRouteImport } from './routes/ru/privacy'
 import { Route as RuKvkkRouteImport } from './routes/ru/kvkk'
 import { Route as RuIndustriesRouteImport } from './routes/ru/industries'
 import { Route as RuExportRouteImport } from './routes/ru/export'
 import { Route as RuContactRouteImport } from './routes/ru/contact'
-import { Route as RuCatalogsRouteImport } from './routes/ru/catalogs'
 import { Route as RuBlogRouteImport } from './routes/ru/blog'
 import { Route as RuAboutRouteImport } from './routes/ru/about'
-import { Route as FrYokohamaRouteImport } from './routes/fr/yokohama'
 import { Route as FrPrivacyRouteImport } from './routes/fr/privacy'
 import { Route as FrKvkkRouteImport } from './routes/fr/kvkk'
 import { Route as FrIndustriesRouteImport } from './routes/fr/industries'
 import { Route as FrExportRouteImport } from './routes/fr/export'
 import { Route as FrContactRouteImport } from './routes/fr/contact'
-import { Route as FrCatalogsRouteImport } from './routes/fr/catalogs'
 import { Route as FrBlogRouteImport } from './routes/fr/blog'
 import { Route as FrAboutRouteImport } from './routes/fr/about'
-import { Route as FaYokohamaRouteImport } from './routes/fa/yokohama'
 import { Route as FaPrivacyRouteImport } from './routes/fa/privacy'
 import { Route as FaKvkkRouteImport } from './routes/fa/kvkk'
 import { Route as FaIndustriesRouteImport } from './routes/fa/industries'
 import { Route as FaExportRouteImport } from './routes/fa/export'
 import { Route as FaContactRouteImport } from './routes/fa/contact'
-import { Route as FaCatalogsRouteImport } from './routes/fa/catalogs'
 import { Route as FaBlogRouteImport } from './routes/fa/blog'
 import { Route as FaAboutRouteImport } from './routes/fa/about'
-import { Route as DeYokohamaRouteImport } from './routes/de/yokohama'
 import { Route as DePrivacyRouteImport } from './routes/de/privacy'
 import { Route as DeKvkkRouteImport } from './routes/de/kvkk'
 import { Route as DeIndustriesRouteImport } from './routes/de/industries'
 import { Route as DeExportRouteImport } from './routes/de/export'
 import { Route as DeContactRouteImport } from './routes/de/contact'
-import { Route as DeCatalogsRouteImport } from './routes/de/catalogs'
 import { Route as DeBlogRouteImport } from './routes/de/blog'
 import { Route as DeAboutRouteImport } from './routes/de/about'
 import { Route as BlogSlugRouteImport } from './routes/blog_.$slug'
-import { Route as ArYokohamaRouteImport } from './routes/ar/yokohama'
 import { Route as ArPrivacyRouteImport } from './routes/ar/privacy'
 import { Route as ArKvkkRouteImport } from './routes/ar/kvkk'
 import { Route as ArIndustriesRouteImport } from './routes/ar/industries'
 import { Route as ArExportRouteImport } from './routes/ar/export'
 import { Route as ArContactRouteImport } from './routes/ar/contact'
-import { Route as ArCatalogsRouteImport } from './routes/ar/catalogs'
 import { Route as ArBlogRouteImport } from './routes/ar/blog'
 import { Route as ArAboutRouteImport } from './routes/ar/about'
-import { Route as YokohamaCategoryProductRouteImport } from './routes/yokohama_.$category.$product'
-import { Route as TrYokohamaCategoryRouteImport } from './routes/tr/yokohama_.$category'
 import { Route as TrBlogSlugRouteImport } from './routes/tr/blog_.$slug'
-import { Route as RuYokohamaCategoryRouteImport } from './routes/ru/yokohama_.$category'
 import { Route as RuBlogSlugRouteImport } from './routes/ru/blog_.$slug'
-import { Route as FrYokohamaCategoryRouteImport } from './routes/fr/yokohama_.$category'
 import { Route as FrBlogSlugRouteImport } from './routes/fr/blog_.$slug'
-import { Route as FaYokohamaCategoryRouteImport } from './routes/fa/yokohama_.$category'
 import { Route as FaBlogSlugRouteImport } from './routes/fa/blog_.$slug'
-import { Route as DeYokohamaCategoryRouteImport } from './routes/de/yokohama_.$category'
 import { Route as DeBlogSlugRouteImport } from './routes/de/blog_.$slug'
-import { Route as ArYokohamaCategoryRouteImport } from './routes/ar/yokohama_.$category'
 import { Route as ArBlogSlugRouteImport } from './routes/ar/blog_.$slug'
-import { Route as TrYokohamaCategoryProductRouteImport } from './routes/tr/yokohama_.$category.$product'
-import { Route as RuYokohamaCategoryProductRouteImport } from './routes/ru/yokohama_.$category.$product'
-import { Route as FrYokohamaCategoryProductRouteImport } from './routes/fr/yokohama_.$category.$product'
-import { Route as FaYokohamaCategoryProductRouteImport } from './routes/fa/yokohama_.$category.$product'
-import { Route as DeYokohamaCategoryProductRouteImport } from './routes/de/yokohama_.$category.$product'
-import { Route as ArYokohamaCategoryProductRouteImport } from './routes/ar/yokohama_.$category.$product'
 
-const YokohamaRoute = YokohamaRouteImport.update({
-  id: '/yokohama',
-  path: '/yokohama',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
@@ -135,11 +102,6 @@ const ExportRoute = ExportRouteImport.update({
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CatalogsRoute = CatalogsRouteImport.update({
-  id: '/catalogs',
-  path: '/catalogs',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogRoute = BlogRouteImport.update({
@@ -187,16 +149,6 @@ const ArIndexRoute = ArIndexRouteImport.update({
   path: '/ar/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const YokohamaCategoryRoute = YokohamaCategoryRouteImport.update({
-  id: '/yokohama_/$category',
-  path: '/yokohama/$category',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const TrYokohamaRoute = TrYokohamaRouteImport.update({
-  id: '/tr/yokohama',
-  path: '/tr/yokohama',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const TrPrivacyRoute = TrPrivacyRouteImport.update({
   id: '/tr/privacy',
   path: '/tr/privacy',
@@ -222,11 +174,6 @@ const TrContactRoute = TrContactRouteImport.update({
   path: '/tr/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TrCatalogsRoute = TrCatalogsRouteImport.update({
-  id: '/tr/catalogs',
-  path: '/tr/catalogs',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const TrBlogRoute = TrBlogRouteImport.update({
   id: '/tr/blog',
   path: '/tr/blog',
@@ -235,11 +182,6 @@ const TrBlogRoute = TrBlogRouteImport.update({
 const TrAboutRoute = TrAboutRouteImport.update({
   id: '/tr/about',
   path: '/tr/about',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const RuYokohamaRoute = RuYokohamaRouteImport.update({
-  id: '/ru/yokohama',
-  path: '/ru/yokohama',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RuPrivacyRoute = RuPrivacyRouteImport.update({
@@ -267,11 +209,6 @@ const RuContactRoute = RuContactRouteImport.update({
   path: '/ru/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
-const RuCatalogsRoute = RuCatalogsRouteImport.update({
-  id: '/ru/catalogs',
-  path: '/ru/catalogs',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const RuBlogRoute = RuBlogRouteImport.update({
   id: '/ru/blog',
   path: '/ru/blog',
@@ -280,11 +217,6 @@ const RuBlogRoute = RuBlogRouteImport.update({
 const RuAboutRoute = RuAboutRouteImport.update({
   id: '/ru/about',
   path: '/ru/about',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FrYokohamaRoute = FrYokohamaRouteImport.update({
-  id: '/fr/yokohama',
-  path: '/fr/yokohama',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FrPrivacyRoute = FrPrivacyRouteImport.update({
@@ -312,11 +244,6 @@ const FrContactRoute = FrContactRouteImport.update({
   path: '/fr/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
-const FrCatalogsRoute = FrCatalogsRouteImport.update({
-  id: '/fr/catalogs',
-  path: '/fr/catalogs',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const FrBlogRoute = FrBlogRouteImport.update({
   id: '/fr/blog',
   path: '/fr/blog',
@@ -325,11 +252,6 @@ const FrBlogRoute = FrBlogRouteImport.update({
 const FrAboutRoute = FrAboutRouteImport.update({
   id: '/fr/about',
   path: '/fr/about',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FaYokohamaRoute = FaYokohamaRouteImport.update({
-  id: '/fa/yokohama',
-  path: '/fa/yokohama',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FaPrivacyRoute = FaPrivacyRouteImport.update({
@@ -357,11 +279,6 @@ const FaContactRoute = FaContactRouteImport.update({
   path: '/fa/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
-const FaCatalogsRoute = FaCatalogsRouteImport.update({
-  id: '/fa/catalogs',
-  path: '/fa/catalogs',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const FaBlogRoute = FaBlogRouteImport.update({
   id: '/fa/blog',
   path: '/fa/blog',
@@ -370,11 +287,6 @@ const FaBlogRoute = FaBlogRouteImport.update({
 const FaAboutRoute = FaAboutRouteImport.update({
   id: '/fa/about',
   path: '/fa/about',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DeYokohamaRoute = DeYokohamaRouteImport.update({
-  id: '/de/yokohama',
-  path: '/de/yokohama',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DePrivacyRoute = DePrivacyRouteImport.update({
@@ -402,11 +314,6 @@ const DeContactRoute = DeContactRouteImport.update({
   path: '/de/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DeCatalogsRoute = DeCatalogsRouteImport.update({
-  id: '/de/catalogs',
-  path: '/de/catalogs',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const DeBlogRoute = DeBlogRouteImport.update({
   id: '/de/blog',
   path: '/de/blog',
@@ -420,11 +327,6 @@ const DeAboutRoute = DeAboutRouteImport.update({
 const BlogSlugRoute = BlogSlugRouteImport.update({
   id: '/blog_/$slug',
   path: '/blog/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ArYokohamaRoute = ArYokohamaRouteImport.update({
-  id: '/ar/yokohama',
-  path: '/ar/yokohama',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ArPrivacyRoute = ArPrivacyRouteImport.update({
@@ -452,11 +354,6 @@ const ArContactRoute = ArContactRouteImport.update({
   path: '/ar/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ArCatalogsRoute = ArCatalogsRouteImport.update({
-  id: '/ar/catalogs',
-  path: '/ar/catalogs',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const ArBlogRoute = ArBlogRouteImport.update({
   id: '/ar/blog',
   path: '/ar/blog',
@@ -467,24 +364,9 @@ const ArAboutRoute = ArAboutRouteImport.update({
   path: '/ar/about',
   getParentRoute: () => rootRouteImport,
 } as any)
-const YokohamaCategoryProductRoute = YokohamaCategoryProductRouteImport.update({
-  id: '/$product',
-  path: '/$product',
-  getParentRoute: () => YokohamaCategoryRoute,
-} as any)
-const TrYokohamaCategoryRoute = TrYokohamaCategoryRouteImport.update({
-  id: '/tr/yokohama_/$category',
-  path: '/tr/yokohama/$category',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const TrBlogSlugRoute = TrBlogSlugRouteImport.update({
   id: '/tr/blog_/$slug',
   path: '/tr/blog/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const RuYokohamaCategoryRoute = RuYokohamaCategoryRouteImport.update({
-  id: '/ru/yokohama_/$category',
-  path: '/ru/yokohama/$category',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RuBlogSlugRoute = RuBlogSlugRouteImport.update({
@@ -492,19 +374,9 @@ const RuBlogSlugRoute = RuBlogSlugRouteImport.update({
   path: '/ru/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
-const FrYokohamaCategoryRoute = FrYokohamaCategoryRouteImport.update({
-  id: '/fr/yokohama_/$category',
-  path: '/fr/yokohama/$category',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const FrBlogSlugRoute = FrBlogSlugRouteImport.update({
   id: '/fr/blog_/$slug',
   path: '/fr/blog/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const FaYokohamaCategoryRoute = FaYokohamaCategoryRouteImport.update({
-  id: '/fa/yokohama_/$category',
-  path: '/fa/yokohama/$category',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FaBlogSlugRoute = FaBlogSlugRouteImport.update({
@@ -512,19 +384,9 @@ const FaBlogSlugRoute = FaBlogSlugRouteImport.update({
   path: '/fa/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DeYokohamaCategoryRoute = DeYokohamaCategoryRouteImport.update({
-  id: '/de/yokohama_/$category',
-  path: '/de/yokohama/$category',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const DeBlogSlugRoute = DeBlogSlugRouteImport.update({
   id: '/de/blog_/$slug',
   path: '/de/blog/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ArYokohamaCategoryRoute = ArYokohamaCategoryRouteImport.update({
-  id: '/ar/yokohama_/$category',
-  path: '/ar/yokohama/$category',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ArBlogSlugRoute = ArBlogSlugRouteImport.update({
@@ -532,111 +394,60 @@ const ArBlogSlugRoute = ArBlogSlugRouteImport.update({
   path: '/ar/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TrYokohamaCategoryProductRoute =
-  TrYokohamaCategoryProductRouteImport.update({
-    id: '/$product',
-    path: '/$product',
-    getParentRoute: () => TrYokohamaCategoryRoute,
-  } as any)
-const RuYokohamaCategoryProductRoute =
-  RuYokohamaCategoryProductRouteImport.update({
-    id: '/$product',
-    path: '/$product',
-    getParentRoute: () => RuYokohamaCategoryRoute,
-  } as any)
-const FrYokohamaCategoryProductRoute =
-  FrYokohamaCategoryProductRouteImport.update({
-    id: '/$product',
-    path: '/$product',
-    getParentRoute: () => FrYokohamaCategoryRoute,
-  } as any)
-const FaYokohamaCategoryProductRoute =
-  FaYokohamaCategoryProductRouteImport.update({
-    id: '/$product',
-    path: '/$product',
-    getParentRoute: () => FaYokohamaCategoryRoute,
-  } as any)
-const DeYokohamaCategoryProductRoute =
-  DeYokohamaCategoryProductRouteImport.update({
-    id: '/$product',
-    path: '/$product',
-    getParentRoute: () => DeYokohamaCategoryRoute,
-  } as any)
-const ArYokohamaCategoryProductRoute =
-  ArYokohamaCategoryProductRouteImport.update({
-    id: '/$product',
-    path: '/$product',
-    getParentRoute: () => ArYokohamaCategoryRoute,
-  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/blog': typeof BlogRoute
-  '/catalogs': typeof CatalogsRoute
   '/contact': typeof ContactRoute
   '/export': typeof ExportRoute
   '/industries': typeof IndustriesRoute
   '/kvkk': typeof KvkkRoute
   '/privacy': typeof PrivacyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/yokohama': typeof YokohamaRoute
   '/ar/about': typeof ArAboutRoute
   '/ar/blog': typeof ArBlogRoute
-  '/ar/catalogs': typeof ArCatalogsRoute
   '/ar/contact': typeof ArContactRoute
   '/ar/export': typeof ArExportRoute
   '/ar/industries': typeof ArIndustriesRoute
   '/ar/kvkk': typeof ArKvkkRoute
   '/ar/privacy': typeof ArPrivacyRoute
-  '/ar/yokohama': typeof ArYokohamaRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/de/about': typeof DeAboutRoute
   '/de/blog': typeof DeBlogRoute
-  '/de/catalogs': typeof DeCatalogsRoute
   '/de/contact': typeof DeContactRoute
   '/de/export': typeof DeExportRoute
   '/de/industries': typeof DeIndustriesRoute
   '/de/kvkk': typeof DeKvkkRoute
   '/de/privacy': typeof DePrivacyRoute
-  '/de/yokohama': typeof DeYokohamaRoute
   '/fa/about': typeof FaAboutRoute
   '/fa/blog': typeof FaBlogRoute
-  '/fa/catalogs': typeof FaCatalogsRoute
   '/fa/contact': typeof FaContactRoute
   '/fa/export': typeof FaExportRoute
   '/fa/industries': typeof FaIndustriesRoute
   '/fa/kvkk': typeof FaKvkkRoute
   '/fa/privacy': typeof FaPrivacyRoute
-  '/fa/yokohama': typeof FaYokohamaRoute
   '/fr/about': typeof FrAboutRoute
   '/fr/blog': typeof FrBlogRoute
-  '/fr/catalogs': typeof FrCatalogsRoute
   '/fr/contact': typeof FrContactRoute
   '/fr/export': typeof FrExportRoute
   '/fr/industries': typeof FrIndustriesRoute
   '/fr/kvkk': typeof FrKvkkRoute
   '/fr/privacy': typeof FrPrivacyRoute
-  '/fr/yokohama': typeof FrYokohamaRoute
   '/ru/about': typeof RuAboutRoute
   '/ru/blog': typeof RuBlogRoute
-  '/ru/catalogs': typeof RuCatalogsRoute
   '/ru/contact': typeof RuContactRoute
   '/ru/export': typeof RuExportRoute
   '/ru/industries': typeof RuIndustriesRoute
   '/ru/kvkk': typeof RuKvkkRoute
   '/ru/privacy': typeof RuPrivacyRoute
-  '/ru/yokohama': typeof RuYokohamaRoute
   '/tr/about': typeof TrAboutRoute
   '/tr/blog': typeof TrBlogRoute
-  '/tr/catalogs': typeof TrCatalogsRoute
   '/tr/contact': typeof TrContactRoute
   '/tr/export': typeof TrExportRoute
   '/tr/industries': typeof TrIndustriesRoute
   '/tr/kvkk': typeof TrKvkkRoute
   '/tr/privacy': typeof TrPrivacyRoute
-  '/tr/yokohama': typeof TrYokohamaRoute
-  '/yokohama/$category': typeof YokohamaCategoryRouteWithChildren
   '/ar/': typeof ArIndexRoute
   '/de/': typeof DeIndexRoute
   '/fa/': typeof FaIndexRoute
@@ -644,93 +455,65 @@ export interface FileRoutesByFullPath {
   '/ru/': typeof RuIndexRoute
   '/tr/': typeof TrIndexRoute
   '/ar/blog/$slug': typeof ArBlogSlugRoute
-  '/ar/yokohama/$category': typeof ArYokohamaCategoryRouteWithChildren
   '/de/blog/$slug': typeof DeBlogSlugRoute
-  '/de/yokohama/$category': typeof DeYokohamaCategoryRouteWithChildren
   '/fa/blog/$slug': typeof FaBlogSlugRoute
-  '/fa/yokohama/$category': typeof FaYokohamaCategoryRouteWithChildren
   '/fr/blog/$slug': typeof FrBlogSlugRoute
-  '/fr/yokohama/$category': typeof FrYokohamaCategoryRouteWithChildren
   '/ru/blog/$slug': typeof RuBlogSlugRoute
-  '/ru/yokohama/$category': typeof RuYokohamaCategoryRouteWithChildren
   '/tr/blog/$slug': typeof TrBlogSlugRoute
-  '/tr/yokohama/$category': typeof TrYokohamaCategoryRouteWithChildren
-  '/yokohama/$category/$product': typeof YokohamaCategoryProductRoute
-  '/ar/yokohama/$category/$product': typeof ArYokohamaCategoryProductRoute
-  '/de/yokohama/$category/$product': typeof DeYokohamaCategoryProductRoute
-  '/fa/yokohama/$category/$product': typeof FaYokohamaCategoryProductRoute
-  '/fr/yokohama/$category/$product': typeof FrYokohamaCategoryProductRoute
-  '/ru/yokohama/$category/$product': typeof RuYokohamaCategoryProductRoute
-  '/tr/yokohama/$category/$product': typeof TrYokohamaCategoryProductRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/blog': typeof BlogRoute
-  '/catalogs': typeof CatalogsRoute
   '/contact': typeof ContactRoute
   '/export': typeof ExportRoute
   '/industries': typeof IndustriesRoute
   '/kvkk': typeof KvkkRoute
   '/privacy': typeof PrivacyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/yokohama': typeof YokohamaRoute
   '/ar/about': typeof ArAboutRoute
   '/ar/blog': typeof ArBlogRoute
-  '/ar/catalogs': typeof ArCatalogsRoute
   '/ar/contact': typeof ArContactRoute
   '/ar/export': typeof ArExportRoute
   '/ar/industries': typeof ArIndustriesRoute
   '/ar/kvkk': typeof ArKvkkRoute
   '/ar/privacy': typeof ArPrivacyRoute
-  '/ar/yokohama': typeof ArYokohamaRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/de/about': typeof DeAboutRoute
   '/de/blog': typeof DeBlogRoute
-  '/de/catalogs': typeof DeCatalogsRoute
   '/de/contact': typeof DeContactRoute
   '/de/export': typeof DeExportRoute
   '/de/industries': typeof DeIndustriesRoute
   '/de/kvkk': typeof DeKvkkRoute
   '/de/privacy': typeof DePrivacyRoute
-  '/de/yokohama': typeof DeYokohamaRoute
   '/fa/about': typeof FaAboutRoute
   '/fa/blog': typeof FaBlogRoute
-  '/fa/catalogs': typeof FaCatalogsRoute
   '/fa/contact': typeof FaContactRoute
   '/fa/export': typeof FaExportRoute
   '/fa/industries': typeof FaIndustriesRoute
   '/fa/kvkk': typeof FaKvkkRoute
   '/fa/privacy': typeof FaPrivacyRoute
-  '/fa/yokohama': typeof FaYokohamaRoute
   '/fr/about': typeof FrAboutRoute
   '/fr/blog': typeof FrBlogRoute
-  '/fr/catalogs': typeof FrCatalogsRoute
   '/fr/contact': typeof FrContactRoute
   '/fr/export': typeof FrExportRoute
   '/fr/industries': typeof FrIndustriesRoute
   '/fr/kvkk': typeof FrKvkkRoute
   '/fr/privacy': typeof FrPrivacyRoute
-  '/fr/yokohama': typeof FrYokohamaRoute
   '/ru/about': typeof RuAboutRoute
   '/ru/blog': typeof RuBlogRoute
-  '/ru/catalogs': typeof RuCatalogsRoute
   '/ru/contact': typeof RuContactRoute
   '/ru/export': typeof RuExportRoute
   '/ru/industries': typeof RuIndustriesRoute
   '/ru/kvkk': typeof RuKvkkRoute
   '/ru/privacy': typeof RuPrivacyRoute
-  '/ru/yokohama': typeof RuYokohamaRoute
   '/tr/about': typeof TrAboutRoute
   '/tr/blog': typeof TrBlogRoute
-  '/tr/catalogs': typeof TrCatalogsRoute
   '/tr/contact': typeof TrContactRoute
   '/tr/export': typeof TrExportRoute
   '/tr/industries': typeof TrIndustriesRoute
   '/tr/kvkk': typeof TrKvkkRoute
   '/tr/privacy': typeof TrPrivacyRoute
-  '/tr/yokohama': typeof TrYokohamaRoute
-  '/yokohama/$category': typeof YokohamaCategoryRouteWithChildren
   '/ar': typeof ArIndexRoute
   '/de': typeof DeIndexRoute
   '/fa': typeof FaIndexRoute
@@ -738,94 +521,66 @@ export interface FileRoutesByTo {
   '/ru': typeof RuIndexRoute
   '/tr': typeof TrIndexRoute
   '/ar/blog/$slug': typeof ArBlogSlugRoute
-  '/ar/yokohama/$category': typeof ArYokohamaCategoryRouteWithChildren
   '/de/blog/$slug': typeof DeBlogSlugRoute
-  '/de/yokohama/$category': typeof DeYokohamaCategoryRouteWithChildren
   '/fa/blog/$slug': typeof FaBlogSlugRoute
-  '/fa/yokohama/$category': typeof FaYokohamaCategoryRouteWithChildren
   '/fr/blog/$slug': typeof FrBlogSlugRoute
-  '/fr/yokohama/$category': typeof FrYokohamaCategoryRouteWithChildren
   '/ru/blog/$slug': typeof RuBlogSlugRoute
-  '/ru/yokohama/$category': typeof RuYokohamaCategoryRouteWithChildren
   '/tr/blog/$slug': typeof TrBlogSlugRoute
-  '/tr/yokohama/$category': typeof TrYokohamaCategoryRouteWithChildren
-  '/yokohama/$category/$product': typeof YokohamaCategoryProductRoute
-  '/ar/yokohama/$category/$product': typeof ArYokohamaCategoryProductRoute
-  '/de/yokohama/$category/$product': typeof DeYokohamaCategoryProductRoute
-  '/fa/yokohama/$category/$product': typeof FaYokohamaCategoryProductRoute
-  '/fr/yokohama/$category/$product': typeof FrYokohamaCategoryProductRoute
-  '/ru/yokohama/$category/$product': typeof RuYokohamaCategoryProductRoute
-  '/tr/yokohama/$category/$product': typeof TrYokohamaCategoryProductRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/blog': typeof BlogRoute
-  '/catalogs': typeof CatalogsRoute
   '/contact': typeof ContactRoute
   '/export': typeof ExportRoute
   '/industries': typeof IndustriesRoute
   '/kvkk': typeof KvkkRoute
   '/privacy': typeof PrivacyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/yokohama': typeof YokohamaRoute
   '/ar/about': typeof ArAboutRoute
   '/ar/blog': typeof ArBlogRoute
-  '/ar/catalogs': typeof ArCatalogsRoute
   '/ar/contact': typeof ArContactRoute
   '/ar/export': typeof ArExportRoute
   '/ar/industries': typeof ArIndustriesRoute
   '/ar/kvkk': typeof ArKvkkRoute
   '/ar/privacy': typeof ArPrivacyRoute
-  '/ar/yokohama': typeof ArYokohamaRoute
   '/blog_/$slug': typeof BlogSlugRoute
   '/de/about': typeof DeAboutRoute
   '/de/blog': typeof DeBlogRoute
-  '/de/catalogs': typeof DeCatalogsRoute
   '/de/contact': typeof DeContactRoute
   '/de/export': typeof DeExportRoute
   '/de/industries': typeof DeIndustriesRoute
   '/de/kvkk': typeof DeKvkkRoute
   '/de/privacy': typeof DePrivacyRoute
-  '/de/yokohama': typeof DeYokohamaRoute
   '/fa/about': typeof FaAboutRoute
   '/fa/blog': typeof FaBlogRoute
-  '/fa/catalogs': typeof FaCatalogsRoute
   '/fa/contact': typeof FaContactRoute
   '/fa/export': typeof FaExportRoute
   '/fa/industries': typeof FaIndustriesRoute
   '/fa/kvkk': typeof FaKvkkRoute
   '/fa/privacy': typeof FaPrivacyRoute
-  '/fa/yokohama': typeof FaYokohamaRoute
   '/fr/about': typeof FrAboutRoute
   '/fr/blog': typeof FrBlogRoute
-  '/fr/catalogs': typeof FrCatalogsRoute
   '/fr/contact': typeof FrContactRoute
   '/fr/export': typeof FrExportRoute
   '/fr/industries': typeof FrIndustriesRoute
   '/fr/kvkk': typeof FrKvkkRoute
   '/fr/privacy': typeof FrPrivacyRoute
-  '/fr/yokohama': typeof FrYokohamaRoute
   '/ru/about': typeof RuAboutRoute
   '/ru/blog': typeof RuBlogRoute
-  '/ru/catalogs': typeof RuCatalogsRoute
   '/ru/contact': typeof RuContactRoute
   '/ru/export': typeof RuExportRoute
   '/ru/industries': typeof RuIndustriesRoute
   '/ru/kvkk': typeof RuKvkkRoute
   '/ru/privacy': typeof RuPrivacyRoute
-  '/ru/yokohama': typeof RuYokohamaRoute
   '/tr/about': typeof TrAboutRoute
   '/tr/blog': typeof TrBlogRoute
-  '/tr/catalogs': typeof TrCatalogsRoute
   '/tr/contact': typeof TrContactRoute
   '/tr/export': typeof TrExportRoute
   '/tr/industries': typeof TrIndustriesRoute
   '/tr/kvkk': typeof TrKvkkRoute
   '/tr/privacy': typeof TrPrivacyRoute
-  '/tr/yokohama': typeof TrYokohamaRoute
-  '/yokohama_/$category': typeof YokohamaCategoryRouteWithChildren
   '/ar/': typeof ArIndexRoute
   '/de/': typeof DeIndexRoute
   '/fa/': typeof FaIndexRoute
@@ -833,24 +588,11 @@ export interface FileRoutesById {
   '/ru/': typeof RuIndexRoute
   '/tr/': typeof TrIndexRoute
   '/ar/blog_/$slug': typeof ArBlogSlugRoute
-  '/ar/yokohama_/$category': typeof ArYokohamaCategoryRouteWithChildren
   '/de/blog_/$slug': typeof DeBlogSlugRoute
-  '/de/yokohama_/$category': typeof DeYokohamaCategoryRouteWithChildren
   '/fa/blog_/$slug': typeof FaBlogSlugRoute
-  '/fa/yokohama_/$category': typeof FaYokohamaCategoryRouteWithChildren
   '/fr/blog_/$slug': typeof FrBlogSlugRoute
-  '/fr/yokohama_/$category': typeof FrYokohamaCategoryRouteWithChildren
   '/ru/blog_/$slug': typeof RuBlogSlugRoute
-  '/ru/yokohama_/$category': typeof RuYokohamaCategoryRouteWithChildren
   '/tr/blog_/$slug': typeof TrBlogSlugRoute
-  '/tr/yokohama_/$category': typeof TrYokohamaCategoryRouteWithChildren
-  '/yokohama_/$category/$product': typeof YokohamaCategoryProductRoute
-  '/ar/yokohama_/$category/$product': typeof ArYokohamaCategoryProductRoute
-  '/de/yokohama_/$category/$product': typeof DeYokohamaCategoryProductRoute
-  '/fa/yokohama_/$category/$product': typeof FaYokohamaCategoryProductRoute
-  '/fr/yokohama_/$category/$product': typeof FrYokohamaCategoryProductRoute
-  '/ru/yokohama_/$category/$product': typeof RuYokohamaCategoryProductRoute
-  '/tr/yokohama_/$category/$product': typeof TrYokohamaCategoryProductRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -858,70 +600,55 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/blog'
-    | '/catalogs'
     | '/contact'
     | '/export'
     | '/industries'
     | '/kvkk'
     | '/privacy'
     | '/sitemap.xml'
-    | '/yokohama'
     | '/ar/about'
     | '/ar/blog'
-    | '/ar/catalogs'
     | '/ar/contact'
     | '/ar/export'
     | '/ar/industries'
     | '/ar/kvkk'
     | '/ar/privacy'
-    | '/ar/yokohama'
     | '/blog/$slug'
     | '/de/about'
     | '/de/blog'
-    | '/de/catalogs'
     | '/de/contact'
     | '/de/export'
     | '/de/industries'
     | '/de/kvkk'
     | '/de/privacy'
-    | '/de/yokohama'
     | '/fa/about'
     | '/fa/blog'
-    | '/fa/catalogs'
     | '/fa/contact'
     | '/fa/export'
     | '/fa/industries'
     | '/fa/kvkk'
     | '/fa/privacy'
-    | '/fa/yokohama'
     | '/fr/about'
     | '/fr/blog'
-    | '/fr/catalogs'
     | '/fr/contact'
     | '/fr/export'
     | '/fr/industries'
     | '/fr/kvkk'
     | '/fr/privacy'
-    | '/fr/yokohama'
     | '/ru/about'
     | '/ru/blog'
-    | '/ru/catalogs'
     | '/ru/contact'
     | '/ru/export'
     | '/ru/industries'
     | '/ru/kvkk'
     | '/ru/privacy'
-    | '/ru/yokohama'
     | '/tr/about'
     | '/tr/blog'
-    | '/tr/catalogs'
     | '/tr/contact'
     | '/tr/export'
     | '/tr/industries'
     | '/tr/kvkk'
     | '/tr/privacy'
-    | '/tr/yokohama'
-    | '/yokohama/$category'
     | '/ar/'
     | '/de/'
     | '/fa/'
@@ -929,93 +656,65 @@ export interface FileRouteTypes {
     | '/ru/'
     | '/tr/'
     | '/ar/blog/$slug'
-    | '/ar/yokohama/$category'
     | '/de/blog/$slug'
-    | '/de/yokohama/$category'
     | '/fa/blog/$slug'
-    | '/fa/yokohama/$category'
     | '/fr/blog/$slug'
-    | '/fr/yokohama/$category'
     | '/ru/blog/$slug'
-    | '/ru/yokohama/$category'
     | '/tr/blog/$slug'
-    | '/tr/yokohama/$category'
-    | '/yokohama/$category/$product'
-    | '/ar/yokohama/$category/$product'
-    | '/de/yokohama/$category/$product'
-    | '/fa/yokohama/$category/$product'
-    | '/fr/yokohama/$category/$product'
-    | '/ru/yokohama/$category/$product'
-    | '/tr/yokohama/$category/$product'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/about'
     | '/blog'
-    | '/catalogs'
     | '/contact'
     | '/export'
     | '/industries'
     | '/kvkk'
     | '/privacy'
     | '/sitemap.xml'
-    | '/yokohama'
     | '/ar/about'
     | '/ar/blog'
-    | '/ar/catalogs'
     | '/ar/contact'
     | '/ar/export'
     | '/ar/industries'
     | '/ar/kvkk'
     | '/ar/privacy'
-    | '/ar/yokohama'
     | '/blog/$slug'
     | '/de/about'
     | '/de/blog'
-    | '/de/catalogs'
     | '/de/contact'
     | '/de/export'
     | '/de/industries'
     | '/de/kvkk'
     | '/de/privacy'
-    | '/de/yokohama'
     | '/fa/about'
     | '/fa/blog'
-    | '/fa/catalogs'
     | '/fa/contact'
     | '/fa/export'
     | '/fa/industries'
     | '/fa/kvkk'
     | '/fa/privacy'
-    | '/fa/yokohama'
     | '/fr/about'
     | '/fr/blog'
-    | '/fr/catalogs'
     | '/fr/contact'
     | '/fr/export'
     | '/fr/industries'
     | '/fr/kvkk'
     | '/fr/privacy'
-    | '/fr/yokohama'
     | '/ru/about'
     | '/ru/blog'
-    | '/ru/catalogs'
     | '/ru/contact'
     | '/ru/export'
     | '/ru/industries'
     | '/ru/kvkk'
     | '/ru/privacy'
-    | '/ru/yokohama'
     | '/tr/about'
     | '/tr/blog'
-    | '/tr/catalogs'
     | '/tr/contact'
     | '/tr/export'
     | '/tr/industries'
     | '/tr/kvkk'
     | '/tr/privacy'
-    | '/tr/yokohama'
-    | '/yokohama/$category'
     | '/ar'
     | '/de'
     | '/fa'
@@ -1023,93 +722,65 @@ export interface FileRouteTypes {
     | '/ru'
     | '/tr'
     | '/ar/blog/$slug'
-    | '/ar/yokohama/$category'
     | '/de/blog/$slug'
-    | '/de/yokohama/$category'
     | '/fa/blog/$slug'
-    | '/fa/yokohama/$category'
     | '/fr/blog/$slug'
-    | '/fr/yokohama/$category'
     | '/ru/blog/$slug'
-    | '/ru/yokohama/$category'
     | '/tr/blog/$slug'
-    | '/tr/yokohama/$category'
-    | '/yokohama/$category/$product'
-    | '/ar/yokohama/$category/$product'
-    | '/de/yokohama/$category/$product'
-    | '/fa/yokohama/$category/$product'
-    | '/fr/yokohama/$category/$product'
-    | '/ru/yokohama/$category/$product'
-    | '/tr/yokohama/$category/$product'
   id:
     | '__root__'
     | '/'
     | '/about'
     | '/blog'
-    | '/catalogs'
     | '/contact'
     | '/export'
     | '/industries'
     | '/kvkk'
     | '/privacy'
     | '/sitemap.xml'
-    | '/yokohama'
     | '/ar/about'
     | '/ar/blog'
-    | '/ar/catalogs'
     | '/ar/contact'
     | '/ar/export'
     | '/ar/industries'
     | '/ar/kvkk'
     | '/ar/privacy'
-    | '/ar/yokohama'
     | '/blog_/$slug'
     | '/de/about'
     | '/de/blog'
-    | '/de/catalogs'
     | '/de/contact'
     | '/de/export'
     | '/de/industries'
     | '/de/kvkk'
     | '/de/privacy'
-    | '/de/yokohama'
     | '/fa/about'
     | '/fa/blog'
-    | '/fa/catalogs'
     | '/fa/contact'
     | '/fa/export'
     | '/fa/industries'
     | '/fa/kvkk'
     | '/fa/privacy'
-    | '/fa/yokohama'
     | '/fr/about'
     | '/fr/blog'
-    | '/fr/catalogs'
     | '/fr/contact'
     | '/fr/export'
     | '/fr/industries'
     | '/fr/kvkk'
     | '/fr/privacy'
-    | '/fr/yokohama'
     | '/ru/about'
     | '/ru/blog'
-    | '/ru/catalogs'
     | '/ru/contact'
     | '/ru/export'
     | '/ru/industries'
     | '/ru/kvkk'
     | '/ru/privacy'
-    | '/ru/yokohama'
     | '/tr/about'
     | '/tr/blog'
-    | '/tr/catalogs'
     | '/tr/contact'
     | '/tr/export'
     | '/tr/industries'
     | '/tr/kvkk'
     | '/tr/privacy'
-    | '/tr/yokohama'
-    | '/yokohama_/$category'
     | '/ar/'
     | '/de/'
     | '/fa/'
@@ -1117,94 +788,66 @@ export interface FileRouteTypes {
     | '/ru/'
     | '/tr/'
     | '/ar/blog_/$slug'
-    | '/ar/yokohama_/$category'
     | '/de/blog_/$slug'
-    | '/de/yokohama_/$category'
     | '/fa/blog_/$slug'
-    | '/fa/yokohama_/$category'
     | '/fr/blog_/$slug'
-    | '/fr/yokohama_/$category'
     | '/ru/blog_/$slug'
-    | '/ru/yokohama_/$category'
     | '/tr/blog_/$slug'
-    | '/tr/yokohama_/$category'
-    | '/yokohama_/$category/$product'
-    | '/ar/yokohama_/$category/$product'
-    | '/de/yokohama_/$category/$product'
-    | '/fa/yokohama_/$category/$product'
-    | '/fr/yokohama_/$category/$product'
-    | '/ru/yokohama_/$category/$product'
-    | '/tr/yokohama_/$category/$product'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   BlogRoute: typeof BlogRoute
-  CatalogsRoute: typeof CatalogsRoute
   ContactRoute: typeof ContactRoute
   ExportRoute: typeof ExportRoute
   IndustriesRoute: typeof IndustriesRoute
   KvkkRoute: typeof KvkkRoute
   PrivacyRoute: typeof PrivacyRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
-  YokohamaRoute: typeof YokohamaRoute
   ArAboutRoute: typeof ArAboutRoute
   ArBlogRoute: typeof ArBlogRoute
-  ArCatalogsRoute: typeof ArCatalogsRoute
   ArContactRoute: typeof ArContactRoute
   ArExportRoute: typeof ArExportRoute
   ArIndustriesRoute: typeof ArIndustriesRoute
   ArKvkkRoute: typeof ArKvkkRoute
   ArPrivacyRoute: typeof ArPrivacyRoute
-  ArYokohamaRoute: typeof ArYokohamaRoute
   BlogSlugRoute: typeof BlogSlugRoute
   DeAboutRoute: typeof DeAboutRoute
   DeBlogRoute: typeof DeBlogRoute
-  DeCatalogsRoute: typeof DeCatalogsRoute
   DeContactRoute: typeof DeContactRoute
   DeExportRoute: typeof DeExportRoute
   DeIndustriesRoute: typeof DeIndustriesRoute
   DeKvkkRoute: typeof DeKvkkRoute
   DePrivacyRoute: typeof DePrivacyRoute
-  DeYokohamaRoute: typeof DeYokohamaRoute
   FaAboutRoute: typeof FaAboutRoute
   FaBlogRoute: typeof FaBlogRoute
-  FaCatalogsRoute: typeof FaCatalogsRoute
   FaContactRoute: typeof FaContactRoute
   FaExportRoute: typeof FaExportRoute
   FaIndustriesRoute: typeof FaIndustriesRoute
   FaKvkkRoute: typeof FaKvkkRoute
   FaPrivacyRoute: typeof FaPrivacyRoute
-  FaYokohamaRoute: typeof FaYokohamaRoute
   FrAboutRoute: typeof FrAboutRoute
   FrBlogRoute: typeof FrBlogRoute
-  FrCatalogsRoute: typeof FrCatalogsRoute
   FrContactRoute: typeof FrContactRoute
   FrExportRoute: typeof FrExportRoute
   FrIndustriesRoute: typeof FrIndustriesRoute
   FrKvkkRoute: typeof FrKvkkRoute
   FrPrivacyRoute: typeof FrPrivacyRoute
-  FrYokohamaRoute: typeof FrYokohamaRoute
   RuAboutRoute: typeof RuAboutRoute
   RuBlogRoute: typeof RuBlogRoute
-  RuCatalogsRoute: typeof RuCatalogsRoute
   RuContactRoute: typeof RuContactRoute
   RuExportRoute: typeof RuExportRoute
   RuIndustriesRoute: typeof RuIndustriesRoute
   RuKvkkRoute: typeof RuKvkkRoute
   RuPrivacyRoute: typeof RuPrivacyRoute
-  RuYokohamaRoute: typeof RuYokohamaRoute
   TrAboutRoute: typeof TrAboutRoute
   TrBlogRoute: typeof TrBlogRoute
-  TrCatalogsRoute: typeof TrCatalogsRoute
   TrContactRoute: typeof TrContactRoute
   TrExportRoute: typeof TrExportRoute
   TrIndustriesRoute: typeof TrIndustriesRoute
   TrKvkkRoute: typeof TrKvkkRoute
   TrPrivacyRoute: typeof TrPrivacyRoute
-  TrYokohamaRoute: typeof TrYokohamaRoute
-  YokohamaCategoryRoute: typeof YokohamaCategoryRouteWithChildren
   ArIndexRoute: typeof ArIndexRoute
   DeIndexRoute: typeof DeIndexRoute
   FaIndexRoute: typeof FaIndexRoute
@@ -1212,28 +855,15 @@ export interface RootRouteChildren {
   RuIndexRoute: typeof RuIndexRoute
   TrIndexRoute: typeof TrIndexRoute
   ArBlogSlugRoute: typeof ArBlogSlugRoute
-  ArYokohamaCategoryRoute: typeof ArYokohamaCategoryRouteWithChildren
   DeBlogSlugRoute: typeof DeBlogSlugRoute
-  DeYokohamaCategoryRoute: typeof DeYokohamaCategoryRouteWithChildren
   FaBlogSlugRoute: typeof FaBlogSlugRoute
-  FaYokohamaCategoryRoute: typeof FaYokohamaCategoryRouteWithChildren
   FrBlogSlugRoute: typeof FrBlogSlugRoute
-  FrYokohamaCategoryRoute: typeof FrYokohamaCategoryRouteWithChildren
   RuBlogSlugRoute: typeof RuBlogSlugRoute
-  RuYokohamaCategoryRoute: typeof RuYokohamaCategoryRouteWithChildren
   TrBlogSlugRoute: typeof TrBlogSlugRoute
-  TrYokohamaCategoryRoute: typeof TrYokohamaCategoryRouteWithChildren
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/yokohama': {
-      id: '/yokohama'
-      path: '/yokohama'
-      fullPath: '/yokohama'
-      preLoaderRoute: typeof YokohamaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/sitemap.xml': {
       id: '/sitemap.xml'
       path: '/sitemap.xml'
@@ -1274,13 +904,6 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/catalogs': {
-      id: '/catalogs'
-      path: '/catalogs'
-      fullPath: '/catalogs'
-      preLoaderRoute: typeof CatalogsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog': {
@@ -1346,20 +969,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/yokohama_/$category': {
-      id: '/yokohama_/$category'
-      path: '/yokohama/$category'
-      fullPath: '/yokohama/$category'
-      preLoaderRoute: typeof YokohamaCategoryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/tr/yokohama': {
-      id: '/tr/yokohama'
-      path: '/tr/yokohama'
-      fullPath: '/tr/yokohama'
-      preLoaderRoute: typeof TrYokohamaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/tr/privacy': {
       id: '/tr/privacy'
       path: '/tr/privacy'
@@ -1395,13 +1004,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TrContactRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/tr/catalogs': {
-      id: '/tr/catalogs'
-      path: '/tr/catalogs'
-      fullPath: '/tr/catalogs'
-      preLoaderRoute: typeof TrCatalogsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/tr/blog': {
       id: '/tr/blog'
       path: '/tr/blog'
@@ -1414,13 +1016,6 @@ declare module '@tanstack/react-router' {
       path: '/tr/about'
       fullPath: '/tr/about'
       preLoaderRoute: typeof TrAboutRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ru/yokohama': {
-      id: '/ru/yokohama'
-      path: '/ru/yokohama'
-      fullPath: '/ru/yokohama'
-      preLoaderRoute: typeof RuYokohamaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ru/privacy': {
@@ -1458,13 +1053,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RuContactRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/ru/catalogs': {
-      id: '/ru/catalogs'
-      path: '/ru/catalogs'
-      fullPath: '/ru/catalogs'
-      preLoaderRoute: typeof RuCatalogsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/ru/blog': {
       id: '/ru/blog'
       path: '/ru/blog'
@@ -1477,13 +1065,6 @@ declare module '@tanstack/react-router' {
       path: '/ru/about'
       fullPath: '/ru/about'
       preLoaderRoute: typeof RuAboutRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/fr/yokohama': {
-      id: '/fr/yokohama'
-      path: '/fr/yokohama'
-      fullPath: '/fr/yokohama'
-      preLoaderRoute: typeof FrYokohamaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/fr/privacy': {
@@ -1521,13 +1102,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FrContactRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/fr/catalogs': {
-      id: '/fr/catalogs'
-      path: '/fr/catalogs'
-      fullPath: '/fr/catalogs'
-      preLoaderRoute: typeof FrCatalogsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/fr/blog': {
       id: '/fr/blog'
       path: '/fr/blog'
@@ -1540,13 +1114,6 @@ declare module '@tanstack/react-router' {
       path: '/fr/about'
       fullPath: '/fr/about'
       preLoaderRoute: typeof FrAboutRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/fa/yokohama': {
-      id: '/fa/yokohama'
-      path: '/fa/yokohama'
-      fullPath: '/fa/yokohama'
-      preLoaderRoute: typeof FaYokohamaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/fa/privacy': {
@@ -1584,13 +1151,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FaContactRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/fa/catalogs': {
-      id: '/fa/catalogs'
-      path: '/fa/catalogs'
-      fullPath: '/fa/catalogs'
-      preLoaderRoute: typeof FaCatalogsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/fa/blog': {
       id: '/fa/blog'
       path: '/fa/blog'
@@ -1603,13 +1163,6 @@ declare module '@tanstack/react-router' {
       path: '/fa/about'
       fullPath: '/fa/about'
       preLoaderRoute: typeof FaAboutRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/de/yokohama': {
-      id: '/de/yokohama'
-      path: '/de/yokohama'
-      fullPath: '/de/yokohama'
-      preLoaderRoute: typeof DeYokohamaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/de/privacy': {
@@ -1647,13 +1200,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DeContactRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/de/catalogs': {
-      id: '/de/catalogs'
-      path: '/de/catalogs'
-      fullPath: '/de/catalogs'
-      preLoaderRoute: typeof DeCatalogsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/de/blog': {
       id: '/de/blog'
       path: '/de/blog'
@@ -1673,13 +1219,6 @@ declare module '@tanstack/react-router' {
       path: '/blog/$slug'
       fullPath: '/blog/$slug'
       preLoaderRoute: typeof BlogSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ar/yokohama': {
-      id: '/ar/yokohama'
-      path: '/ar/yokohama'
-      fullPath: '/ar/yokohama'
-      preLoaderRoute: typeof ArYokohamaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ar/privacy': {
@@ -1717,13 +1256,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArContactRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/ar/catalogs': {
-      id: '/ar/catalogs'
-      path: '/ar/catalogs'
-      fullPath: '/ar/catalogs'
-      preLoaderRoute: typeof ArCatalogsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/ar/blog': {
       id: '/ar/blog'
       path: '/ar/blog'
@@ -1738,32 +1270,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArAboutRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/yokohama_/$category/$product': {
-      id: '/yokohama_/$category/$product'
-      path: '/$product'
-      fullPath: '/yokohama/$category/$product'
-      preLoaderRoute: typeof YokohamaCategoryProductRouteImport
-      parentRoute: typeof YokohamaCategoryRoute
-    }
-    '/tr/yokohama_/$category': {
-      id: '/tr/yokohama_/$category'
-      path: '/tr/yokohama/$category'
-      fullPath: '/tr/yokohama/$category'
-      preLoaderRoute: typeof TrYokohamaCategoryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/tr/blog_/$slug': {
       id: '/tr/blog_/$slug'
       path: '/tr/blog/$slug'
       fullPath: '/tr/blog/$slug'
       preLoaderRoute: typeof TrBlogSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ru/yokohama_/$category': {
-      id: '/ru/yokohama_/$category'
-      path: '/ru/yokohama/$category'
-      fullPath: '/ru/yokohama/$category'
-      preLoaderRoute: typeof RuYokohamaCategoryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ru/blog_/$slug': {
@@ -1773,25 +1284,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RuBlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/fr/yokohama_/$category': {
-      id: '/fr/yokohama_/$category'
-      path: '/fr/yokohama/$category'
-      fullPath: '/fr/yokohama/$category'
-      preLoaderRoute: typeof FrYokohamaCategoryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/fr/blog_/$slug': {
       id: '/fr/blog_/$slug'
       path: '/fr/blog/$slug'
       fullPath: '/fr/blog/$slug'
       preLoaderRoute: typeof FrBlogSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/fa/yokohama_/$category': {
-      id: '/fa/yokohama_/$category'
-      path: '/fa/yokohama/$category'
-      fullPath: '/fa/yokohama/$category'
-      preLoaderRoute: typeof FaYokohamaCategoryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/fa/blog_/$slug': {
@@ -1801,25 +1298,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FaBlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/de/yokohama_/$category': {
-      id: '/de/yokohama_/$category'
-      path: '/de/yokohama/$category'
-      fullPath: '/de/yokohama/$category'
-      preLoaderRoute: typeof DeYokohamaCategoryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/de/blog_/$slug': {
       id: '/de/blog_/$slug'
       path: '/de/blog/$slug'
       fullPath: '/de/blog/$slug'
       preLoaderRoute: typeof DeBlogSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ar/yokohama_/$category': {
-      id: '/ar/yokohama_/$category'
-      path: '/ar/yokohama/$category'
-      fullPath: '/ar/yokohama/$category'
-      preLoaderRoute: typeof ArYokohamaCategoryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ar/blog_/$slug': {
@@ -1829,196 +1312,62 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ArBlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/tr/yokohama_/$category/$product': {
-      id: '/tr/yokohama_/$category/$product'
-      path: '/$product'
-      fullPath: '/tr/yokohama/$category/$product'
-      preLoaderRoute: typeof TrYokohamaCategoryProductRouteImport
-      parentRoute: typeof TrYokohamaCategoryRoute
-    }
-    '/ru/yokohama_/$category/$product': {
-      id: '/ru/yokohama_/$category/$product'
-      path: '/$product'
-      fullPath: '/ru/yokohama/$category/$product'
-      preLoaderRoute: typeof RuYokohamaCategoryProductRouteImport
-      parentRoute: typeof RuYokohamaCategoryRoute
-    }
-    '/fr/yokohama_/$category/$product': {
-      id: '/fr/yokohama_/$category/$product'
-      path: '/$product'
-      fullPath: '/fr/yokohama/$category/$product'
-      preLoaderRoute: typeof FrYokohamaCategoryProductRouteImport
-      parentRoute: typeof FrYokohamaCategoryRoute
-    }
-    '/fa/yokohama_/$category/$product': {
-      id: '/fa/yokohama_/$category/$product'
-      path: '/$product'
-      fullPath: '/fa/yokohama/$category/$product'
-      preLoaderRoute: typeof FaYokohamaCategoryProductRouteImport
-      parentRoute: typeof FaYokohamaCategoryRoute
-    }
-    '/de/yokohama_/$category/$product': {
-      id: '/de/yokohama_/$category/$product'
-      path: '/$product'
-      fullPath: '/de/yokohama/$category/$product'
-      preLoaderRoute: typeof DeYokohamaCategoryProductRouteImport
-      parentRoute: typeof DeYokohamaCategoryRoute
-    }
-    '/ar/yokohama_/$category/$product': {
-      id: '/ar/yokohama_/$category/$product'
-      path: '/$product'
-      fullPath: '/ar/yokohama/$category/$product'
-      preLoaderRoute: typeof ArYokohamaCategoryProductRouteImport
-      parentRoute: typeof ArYokohamaCategoryRoute
-    }
   }
 }
-
-interface YokohamaCategoryRouteChildren {
-  YokohamaCategoryProductRoute: typeof YokohamaCategoryProductRoute
-}
-
-const YokohamaCategoryRouteChildren: YokohamaCategoryRouteChildren = {
-  YokohamaCategoryProductRoute: YokohamaCategoryProductRoute,
-}
-
-const YokohamaCategoryRouteWithChildren =
-  YokohamaCategoryRoute._addFileChildren(YokohamaCategoryRouteChildren)
-
-interface ArYokohamaCategoryRouteChildren {
-  ArYokohamaCategoryProductRoute: typeof ArYokohamaCategoryProductRoute
-}
-
-const ArYokohamaCategoryRouteChildren: ArYokohamaCategoryRouteChildren = {
-  ArYokohamaCategoryProductRoute: ArYokohamaCategoryProductRoute,
-}
-
-const ArYokohamaCategoryRouteWithChildren =
-  ArYokohamaCategoryRoute._addFileChildren(ArYokohamaCategoryRouteChildren)
-
-interface DeYokohamaCategoryRouteChildren {
-  DeYokohamaCategoryProductRoute: typeof DeYokohamaCategoryProductRoute
-}
-
-const DeYokohamaCategoryRouteChildren: DeYokohamaCategoryRouteChildren = {
-  DeYokohamaCategoryProductRoute: DeYokohamaCategoryProductRoute,
-}
-
-const DeYokohamaCategoryRouteWithChildren =
-  DeYokohamaCategoryRoute._addFileChildren(DeYokohamaCategoryRouteChildren)
-
-interface FaYokohamaCategoryRouteChildren {
-  FaYokohamaCategoryProductRoute: typeof FaYokohamaCategoryProductRoute
-}
-
-const FaYokohamaCategoryRouteChildren: FaYokohamaCategoryRouteChildren = {
-  FaYokohamaCategoryProductRoute: FaYokohamaCategoryProductRoute,
-}
-
-const FaYokohamaCategoryRouteWithChildren =
-  FaYokohamaCategoryRoute._addFileChildren(FaYokohamaCategoryRouteChildren)
-
-interface FrYokohamaCategoryRouteChildren {
-  FrYokohamaCategoryProductRoute: typeof FrYokohamaCategoryProductRoute
-}
-
-const FrYokohamaCategoryRouteChildren: FrYokohamaCategoryRouteChildren = {
-  FrYokohamaCategoryProductRoute: FrYokohamaCategoryProductRoute,
-}
-
-const FrYokohamaCategoryRouteWithChildren =
-  FrYokohamaCategoryRoute._addFileChildren(FrYokohamaCategoryRouteChildren)
-
-interface RuYokohamaCategoryRouteChildren {
-  RuYokohamaCategoryProductRoute: typeof RuYokohamaCategoryProductRoute
-}
-
-const RuYokohamaCategoryRouteChildren: RuYokohamaCategoryRouteChildren = {
-  RuYokohamaCategoryProductRoute: RuYokohamaCategoryProductRoute,
-}
-
-const RuYokohamaCategoryRouteWithChildren =
-  RuYokohamaCategoryRoute._addFileChildren(RuYokohamaCategoryRouteChildren)
-
-interface TrYokohamaCategoryRouteChildren {
-  TrYokohamaCategoryProductRoute: typeof TrYokohamaCategoryProductRoute
-}
-
-const TrYokohamaCategoryRouteChildren: TrYokohamaCategoryRouteChildren = {
-  TrYokohamaCategoryProductRoute: TrYokohamaCategoryProductRoute,
-}
-
-const TrYokohamaCategoryRouteWithChildren =
-  TrYokohamaCategoryRoute._addFileChildren(TrYokohamaCategoryRouteChildren)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   BlogRoute: BlogRoute,
-  CatalogsRoute: CatalogsRoute,
   ContactRoute: ContactRoute,
   ExportRoute: ExportRoute,
   IndustriesRoute: IndustriesRoute,
   KvkkRoute: KvkkRoute,
   PrivacyRoute: PrivacyRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
-  YokohamaRoute: YokohamaRoute,
   ArAboutRoute: ArAboutRoute,
   ArBlogRoute: ArBlogRoute,
-  ArCatalogsRoute: ArCatalogsRoute,
   ArContactRoute: ArContactRoute,
   ArExportRoute: ArExportRoute,
   ArIndustriesRoute: ArIndustriesRoute,
   ArKvkkRoute: ArKvkkRoute,
   ArPrivacyRoute: ArPrivacyRoute,
-  ArYokohamaRoute: ArYokohamaRoute,
   BlogSlugRoute: BlogSlugRoute,
   DeAboutRoute: DeAboutRoute,
   DeBlogRoute: DeBlogRoute,
-  DeCatalogsRoute: DeCatalogsRoute,
   DeContactRoute: DeContactRoute,
   DeExportRoute: DeExportRoute,
   DeIndustriesRoute: DeIndustriesRoute,
   DeKvkkRoute: DeKvkkRoute,
   DePrivacyRoute: DePrivacyRoute,
-  DeYokohamaRoute: DeYokohamaRoute,
   FaAboutRoute: FaAboutRoute,
   FaBlogRoute: FaBlogRoute,
-  FaCatalogsRoute: FaCatalogsRoute,
   FaContactRoute: FaContactRoute,
   FaExportRoute: FaExportRoute,
   FaIndustriesRoute: FaIndustriesRoute,
   FaKvkkRoute: FaKvkkRoute,
   FaPrivacyRoute: FaPrivacyRoute,
-  FaYokohamaRoute: FaYokohamaRoute,
   FrAboutRoute: FrAboutRoute,
   FrBlogRoute: FrBlogRoute,
-  FrCatalogsRoute: FrCatalogsRoute,
   FrContactRoute: FrContactRoute,
   FrExportRoute: FrExportRoute,
   FrIndustriesRoute: FrIndustriesRoute,
   FrKvkkRoute: FrKvkkRoute,
   FrPrivacyRoute: FrPrivacyRoute,
-  FrYokohamaRoute: FrYokohamaRoute,
   RuAboutRoute: RuAboutRoute,
   RuBlogRoute: RuBlogRoute,
-  RuCatalogsRoute: RuCatalogsRoute,
   RuContactRoute: RuContactRoute,
   RuExportRoute: RuExportRoute,
   RuIndustriesRoute: RuIndustriesRoute,
   RuKvkkRoute: RuKvkkRoute,
   RuPrivacyRoute: RuPrivacyRoute,
-  RuYokohamaRoute: RuYokohamaRoute,
   TrAboutRoute: TrAboutRoute,
   TrBlogRoute: TrBlogRoute,
-  TrCatalogsRoute: TrCatalogsRoute,
   TrContactRoute: TrContactRoute,
   TrExportRoute: TrExportRoute,
   TrIndustriesRoute: TrIndustriesRoute,
   TrKvkkRoute: TrKvkkRoute,
   TrPrivacyRoute: TrPrivacyRoute,
-  TrYokohamaRoute: TrYokohamaRoute,
-  YokohamaCategoryRoute: YokohamaCategoryRouteWithChildren,
   ArIndexRoute: ArIndexRoute,
   DeIndexRoute: DeIndexRoute,
   FaIndexRoute: FaIndexRoute,
@@ -2026,17 +1375,11 @@ const rootRouteChildren: RootRouteChildren = {
   RuIndexRoute: RuIndexRoute,
   TrIndexRoute: TrIndexRoute,
   ArBlogSlugRoute: ArBlogSlugRoute,
-  ArYokohamaCategoryRoute: ArYokohamaCategoryRouteWithChildren,
   DeBlogSlugRoute: DeBlogSlugRoute,
-  DeYokohamaCategoryRoute: DeYokohamaCategoryRouteWithChildren,
   FaBlogSlugRoute: FaBlogSlugRoute,
-  FaYokohamaCategoryRoute: FaYokohamaCategoryRouteWithChildren,
   FrBlogSlugRoute: FrBlogSlugRoute,
-  FrYokohamaCategoryRoute: FrYokohamaCategoryRouteWithChildren,
   RuBlogSlugRoute: RuBlogSlugRoute,
-  RuYokohamaCategoryRoute: RuYokohamaCategoryRouteWithChildren,
   TrBlogSlugRoute: TrBlogSlugRoute,
-  TrYokohamaCategoryRoute: TrYokohamaCategoryRouteWithChildren,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
